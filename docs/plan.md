@@ -150,3 +150,41 @@ For each block pair, form values from `(R1,C1,R2,C2)` in both layouts; test simp
 - Digit frequencies: odd ≈ 12.5% each, even ≈ 7.4% each (explained entirely by page classes).
 - Row 0 digits: uniform 0–9 across all pages.
 - Font digit CIDs: `0=<043C>`, `1=<043E>`, `2..9=<0440>..<0447>`; block `=<05B7>`; letters have individual CIDs.
+
+## 7. ARG context (from the live marketing site)
+
+The puzzle is a job application in the *Neuromancer* (Apple TV) ARG:
+
+- Trailhead: teaser IP -> `runbeyondreality.com` -> Ono-Sendai Model 7 console.
+- Console: `DIX` -> Memory 1 -> *The Hard Line* / *Tessier-Ashpool* recruitment portal.
+- Test packet is downloaded from **Organometallic Designer III -> Apply now -> Download Materials**; the page says:
+  > "Our Organometallics team is the best, bar none. Prove you're one of them. ... You'll prove your success with a 14-character string."
+- The solution entry is an on-screen keyboard: digits `0-9`, letters `A-Z`; submission is checked server-side.
+- The check is `POST /api/console/solution` with `{"solutionHash": sha256("osos-entry:" + ANSWER.toUpperCase())}` (client code in `assets/1-BwNKB-U3.js`). A 403 means wrong; success returns a question token. Other console jobs ("Fabrication and Testing Research Associate", etc.) are lore quizzes from the brochure and are separate from this puzzle.
+- Site assets downloaded to `input/assets/`: the Tessier-Ashpool brochure (front/back/flap/inside pages), room/environment images, prologue images, console screen, etc.
+
+Community/ARG hints received (unverified):
+- "marching squares", "moiré" — point at contour extraction from a scalar field and overlaying periodic grids/layers.
+- Key words seen elsewhere in the ARG: `FABRICATIONS`, `TESTING`, `DECADE` (these look like answers to the *Fabrication and Testing* job quiz, not necessarily this puzzle).
+- A possible 7-letter fragment: `OFOMFHS` (unconfirmed, source unclear).
+
+## 8. Status and code
+
+Not cracked. Best structural leads remain the π glyph (28 = 14×2, split into two 14-cell halves) and the 14+14 digit centre cross on letter pages. The digits themselves are provably i.i.d. noise (uniform per page class; no spatial, cross-page, or cross-cell correlation), so the payload must be in the specials/layout.
+
+Tools added:
+
+```bash
+# 1) extract all 585 grids (JSON: grid, class, letters, blocks)
+python3 tools/extract_pdf.py input/organometallic-designer-iii.pdf -o extracted.json
+
+# 2) summary: page classes, digit stats, letter pairs, π overlay, cross stats
+python3 tools/analyze.py extracted.json
+```
+
+Notes for future work:
+- `input/all.txt` is the raw `pdftotext` dump (tracked).
+- `input/pi_digits.txt` is the first 20k digits of π (tracked) used for the π-substring test (negative).
+- The π block set is *not* edge-connected (components 21/2/2/1/2) — it behaves like a **contour trace**, consistent with the "marching squares" hint.
+- The 28 blocks have no domino tiling and no single symmetry pairing; only their page-number parity splits perfectly 14 even / 14 odd.
+- Submission format is hashed, so candidates can only be verified through the site.
