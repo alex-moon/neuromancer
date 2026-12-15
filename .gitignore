@@ -224,3 +224,9 @@ __marimo__/
 
 input/neuromancer.txt
 
+
+# Local working files (not committed)
+tmp/
+
+# Playwright CLI session artifacts
+.playwright-cli/
