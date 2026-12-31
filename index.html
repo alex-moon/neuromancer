@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neuromancer Grid Explorer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen pb-12">
+
+    <!-- Sticky Drag-Lock & Mode Switcher Bar -->
+    <div class="sticky top-0 z-50 bg-slate-850/95 backdrop-blur-md border-b border-slate-700 shadow-lg px-6 py-4">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <!-- Mode Switcher -->
+            <div class="flex bg-slate-800 p-1 rounded-lg border border-slate-700">
+                <button id="btn-free-mode" class="px-4 py-2 text-sm font-semibold rounded-md bg-teal-500 text-slate-950 transition duration-150">
+                    Free Mode
+                </button>
+                <button id="btn-phrase-mode" class="px-4 py-2 text-sm font-semibold rounded-md text-slate-400 hover:text-slate-200 transition duration-150">
+                    Phrase Mode 🔠
+                </button>
+            </div>
+
+            <!-- Sticky Drag Toggle (Free Mode only) -->
+            <div id="drag-lock-container" class="flex items-center gap-3">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Drag & Drop status:</span>
+                <button id="btn-drag-toggle" class="px-4 py-1.5 rounded-full text-xs font-bold border border-emerald-500/30 bg-emerald-950/40 text-emerald-400 flex items-center gap-2 transition-all hover:bg-emerald-900/50">
+                    <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+                    Drag Enabled (Unlocked)
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="py-6 px-8 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto">
+            <h1 class="text-3xl font-black tracking-tight text-teal-400">Neuromancer Grid Explorer</h1>
+            <p class="text-slate-400 text-sm mt-1">Explore, filter, and arrange decoded page layouts to crack the cipher</p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto p-6 md:p-8 space-y-8">
+
+        <!-- Controls Section for Free Mode -->
+        <section id="controls-free-mode" class="bg-slate-800 rounded-xl p-6 border border-slate-700/50 shadow-sm space-y-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-6 gap-6">
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Parity Type</label>
+                    <select id="filter-parity" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:ring-2 focus:ring-teal-500">
+                        <option value="all">All Parities</option>
+                        <option value="all_even">All Even</option>
+                        <option value="all_odd">All Odd</option>
+                        <option value="mix">Mixed Parity</option>
+                        <option value="metadata_page">Metadata/Pages</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Blocks Presence</label>
+                    <select id="filter-blocks" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:ring-2 focus:ring-teal-500">
+                        <option value="all">Either</option>
+                        <option value="has_blocks">Has Blocks (█)</option>
+                        <option value="no_blocks">No Blocks</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Center Character</label>
+                    <select id="filter-center" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:ring-2 focus:ring-teal-500">
+                        <option value="all">All Characters</option>
+                        <option value="letter">Has Letter (A-Z)</option>
+                        <option value="digit">Has Digit (0-9)</option>
+                        <option value="block">Has Block (█)</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">⭐ Hidden Shape</label>
+                    <select id="filter-hidden-shape" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:ring-2 focus:ring-teal-500">
+                        <option value="all">All Pages</option>
+                        <option value="has_shape">Has Hidden Shape Letter</option>
+                        <option value="black_odd">BLACK Shapes (Odd Digits)</option>
+                        <option value="white_even">WHITE Shapes (Even Digits)</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">🧭 Cross Shift Range</label>
+                    <select id="filter-cross-shift" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:ring-2 focus:ring-teal-500">
+                        <option value="all">All Offsets</option>
+                        <option value="has_offset">Has Offset Partner</option>
+                        <option value="under_100">Short Shift (&lt; 100 pages)</option>
+                        <option value="over_100">Long Shift (&ge; 100 pages)</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Sorting Rule</label>
+                    <select id="sort-rule" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:ring-2 focus:ring-teal-500">
+                        <option value="index-asc">Page Index (Ascending)</option>
+                        <option value="index-desc">Page Index (Descending)</option>
+                        <option value="center-alpha">Center Character (A-Z)</option>
+                        <option value="blocks-count">Blocks Count (High to Low)</option>
+                    </select>
+                </div>
+            </div>
+            <div id="stats-display-container" class="bg-slate-900/60 border border-slate-700/40 rounded-lg p-3 text-xs text-slate-300 flex items-center justify-between">
+                <span>📊 Status: <strong id="stats-display" class="text-teal-400">Loading records...</strong></span>
+            </div>
+        </section>
+
+        <!-- Controls Section for Phrase Mode -->
+        <section id="controls-phrase-mode" class="hidden bg-slate-800 rounded-xl p-6 border border-slate-700/50 shadow-sm space-y-4">
+            <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Input Phrase (Letters A-X, case-insensitive)</label>
+                <input id="input-phrase" type="text" placeholder="Enter phrase here (e.g. ATTACK ANGLE)..."
+                       class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 text-lg text-slate-100 focus:outline-none focus:ring-2 focus:ring-teal-500 placeholder-slate-600 font-mono tracking-wider">
+            </div>
+            <div id="phrase-warning-container" class="hidden bg-amber-950/40 border border-amber-800/60 rounded-lg p-3 text-xs text-amber-300 flex items-center gap-2">
+                <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+                <span id="phrase-warning-text">Stripped invalid characters</span>
+            </div>
+        </section>
+
+        <!-- Delineated Set Layouts for Phrase Mode -->
+        <div id="phrase-sets-container" class="hidden space-y-8">
+            <div class="border-l-4 border-teal-500 pl-4 py-1">
+                <h3 class="text-lg font-bold text-teal-300">First Complete Arrangement</h3>
+                <p class="text-xs text-slate-400">The first set of matching character occurrences</p>
+            </div>
+            <div id="grid-container-set-1" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
+                <!-- Rendered Phrase Set 1 -->
+            </div>
+
+            <div class="border-l-4 border-amber-500 pl-4 py-1 pt-6">
+                <h3 class="text-lg font-bold text-amber-300">Second Complete Arrangement</h3>
+                <p class="text-xs text-slate-400">The second set of matching character occurrences</p>
+            </div>
+            <div id="grid-container-set-2" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
+                <!-- Rendered Phrase Set 2 -->
+            </div>
+        </div>
+
+        <!-- Master Grid Container (Used for Free Mode) -->
+        <section id="free-grid-section">
+            <div id="grid-container" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
+                <!-- Dynamically Rendered Page Cards -->
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        let allPages = [];
+        let currentFilteredPages = [];
+        let dragEnabled = true;
+        let currentMode = 'free';
+
+        const gridContainer = document.getElementById('grid-container');
+        const gridSet1 = document.getElementById('grid-container-set-1');
+        const gridSet2 = document.getElementById('grid-container-set-2');
+
+        const freeGridSection = document.getElementById('free-grid-section');
+        const phraseSetsContainer = document.getElementById('phrase-sets-container');
+
+        const controlsFree = document.getElementById('controls-free-mode');
+        const controlsPhrase = document.getElementById('controls-phrase-mode');
+
+        const sortable = new Sortable(gridContainer, { 
+            animation: 150,
+            ghostClass: 'bg-slate-700',
+            dragClass: 'opacity-50',
+            disabled: !dragEnabled
+        });
+
+        const btnDragToggle = document.getElementById('btn-drag-toggle');
+        btnDragToggle.addEventListener('click', () => {
+            dragEnabled = !dragEnabled;
+            sortable.option('disabled', !dragEnabled);
+            if (dragEnabled) {
+                btnDragToggle.className = "px-4 py-1.5 rounded-full text-xs font-bold border border-emerald-500/30 bg-emerald-950/40 text-emerald-400 flex items-center gap-2 transition-all hover:bg-emerald-900/50";
+                btnDragToggle.innerHTML = '<span class="h-2 w-2 rounded-full bg-emerald-400"></span>Drag Enabled (Unlocked)';
+            } else {
+                btnDragToggle.className = "px-4 py-1.5 rounded-full text-xs font-bold border border-rose-500/30 bg-rose-950/40 text-rose-400 flex items-center gap-2 transition-all hover:bg-rose-900/50";
+                btnDragToggle.innerHTML = '<span class="h-2 w-2 rounded-full bg-rose-500"></span>Drag Disabled (Locked)';
+            }
+        });
+
+        const btnFree = document.getElementById('btn-free-mode');
+        const btnPhrase = document.getElementById('btn-phrase-mode');
+        const dragLockContainer = document.getElementById('drag-lock-container');
+
+        btnFree.addEventListener('click', () => switchMode('free'));
+        btnPhrase.addEventListener('click', () => switchMode('phrase'));
+
+        function switchMode(mode) {
+            currentMode = mode;
+            if (mode === 'free') {
+                btnFree.className = "px-4 py-2 text-sm font-semibold rounded-md bg-teal-500 text-slate-950 transition duration-150";
+                btnPhrase.className = "px-4 py-2 text-sm font-semibold rounded-md text-slate-400 hover:text-slate-200 transition duration-150";
+                dragLockContainer.classList.remove('hidden');
+                controlsFree.classList.remove('hidden');
+                controlsPhrase.classList.add('hidden');
+                freeGridSection.classList.remove('hidden');
+                phraseSetsContainer.classList.add('hidden');
+                sortable.option('disabled', !dragEnabled);
+                applyFiltersAndSorting();
+            } else {
+                btnPhrase.className = "px-4 py-2 text-sm font-semibold rounded-md bg-teal-500 text-slate-950 transition duration-150";
+                btnFree.className = "px-4 py-2 text-sm font-semibold rounded-md text-slate-400 hover:text-slate-200 transition duration-150";
+                dragLockContainer.classList.add('hidden');
+                controlsFree.classList.add('hidden');
+                controlsPhrase.classList.remove('hidden');
+                freeGridSection.classList.add('hidden');
+                phraseSetsContainer.classList.remove('hidden');
+                sortable.option('disabled', true);
+                processPhraseInput();
+            }
+        }
+
+        fetch('pages_metadata.json')
+            .then(res => res.json())
+            .then(data => {
+                allPages = Object.values(data);
+                applyFiltersAndSorting();
+            });
+
+        document.getElementById('filter-parity').addEventListener('change', applyFiltersAndSorting);
+        document.getElementById('filter-blocks').addEventListener('change', applyFiltersAndSorting);
+        document.getElementById('filter-center').addEventListener('change', applyFiltersAndSorting);
+        document.getElementById('filter-hidden-shape').addEventListener('change', applyFiltersAndSorting);
+        document.getElementById('filter-cross-shift').addEventListener('change', applyFiltersAndSorting);
+        document.getElementById('sort-rule').addEventListener('change', applyFiltersAndSorting);
+
+        const inputPhrase = document.getElementById('input-phrase');
+        inputPhrase.addEventListener('input', processPhraseInput);
+
+        function applyFiltersAndSorting() {
+            if (currentMode !== 'free') return;
+            const parityVal = document.getElementById('filter-parity').value;
+            const blocksVal = document.getElementById('filter-blocks').value;
+            const centerVal = document.getElementById('filter-center').value;
+            const hiddenVal = document.getElementById('filter-hidden-shape').value;
+            const shiftVal = document.getElementById('filter-cross-shift').value;
+            const sortVal = document.getElementById('sort-rule').value;
+
+            currentFilteredPages = allPages.filter(page => {
+                if (parityVal !== 'all' && page.parity_type !== parityVal) return false;
+                if (blocksVal === 'has_blocks' && (!page.black_blocks || page.black_blocks.length === 0)) return false;
+                if (blocksVal === 'no_blocks' && page.black_blocks && page.black_blocks.length > 0) return false;
+                if (centerVal === 'letter') {
+                    if (!page.center_character || !/^[A-Za-z]$/.test(page.center_character)) return false;
+                } else if (centerVal === 'digit') {
+                    if (!page.center_character || !/^[0-9]$/.test(page.center_character)) return false;
+                } else if (centerVal === 'block') {
+                    if (page.center_character !== '█') return false;
+                }
+
+                if (hiddenVal === 'has_shape' && !page.hidden_shape) return false;
+                if (hiddenVal === 'black_odd' && (!page.hidden_shape || !page.hidden_shape.color_type.includes('BLACK'))) return false;
+                if (hiddenVal === 'white_even' && (!page.hidden_shape || !page.hidden_shape.color_type.includes('WHITE'))) return false;
+
+                if (shiftVal === 'has_offset' && !page.offset_vector) return false;
+                if (shiftVal === 'under_100') {
+                    if (!page.offset_vector || page.offset_vector.index_diff >= 100) return false;
+                }
+                if (shiftVal === 'over_100') {
+                    if (!page.offset_vector || page.offset_vector.index_diff < 100) return false;
+                }
+
+                return true;
+            });
+
+            currentFilteredPages.sort((a, b) => {
+                if (sortVal === 'index-asc') return a.page_index - b.page_index;
+                if (sortVal === 'index-desc') return b.page_index - a.page_index;
+                if (sortVal === 'center-alpha') { 
+                    const charA = a.center_character || '';
+                    const charB = b.center_character || '';
+                    return charA.localeCompare(charB);
+                }
+                if (sortVal === 'blocks-count') {
+                    const bA = a.black_blocks ? a.black_blocks.length : 0;
+                    const bB = b.black_blocks ? b.black_blocks.length : 0;
+                    return bB - bA;
+                }
+                return 0;
+            });
+
+            document.getElementById('stats-display').innerText = `Showing ${currentFilteredPages.length} of ${allPages.length} pages`;
+            renderTargetGrid(gridContainer, currentFilteredPages);
+        }
+
+        function processPhraseInput() {
+            const rawInput = inputPhrase.value.toUpperCase();
+            const warningContainer = document.getElementById('phrase-warning-container');
+            const warningText = document.getElementById('phrase-warning-text');
+            let sanitizedPhrase = '';
+            let strippedChars = [];
+            const validRegex = /^[A-X]$/;
+
+            for (let char of rawInput) {
+                if (validRegex.test(char)) {
+                    sanitizedPhrase += char;
+                } else {
+                    if (char.trim() !== '') strippedChars.push(char);
+                    else strippedChars.push('space');
+                }
+            }
+
+            if (strippedChars.length > 0) {
+                warningContainer.classList.remove('hidden');
+                const uniqueStripped = [...new Set(strippedChars)].join(', ');
+                warningText.innerText = `Stripped invalid characters: (${uniqueStripped})`;
+            } else {
+                warningContainer.classList.add('hidden');
+            }
+
+            const set1Pages = [];
+            const set2Pages = [];
+            for (let char of sanitizedPhrase) {
+                const matches = allPages.filter(p => p.center_character && p.center_character.toUpperCase() === char);
+                if (matches.length > 0) {
+                    set1Pages.push(matches[0]);
+                    if (matches.length > 1) set2Pages.push(matches[1]);
+                    else set2Pages.push(matches[0]);
+                }
+            }
+            renderTargetGrid(gridSet1, set1Pages);
+            renderTargetGrid(gridSet2, set2Pages);
+        }
+
+        function renderTargetGrid(containerElement, pagesList) {
+            containerElement.innerHTML = '';
+            if (pagesList.length === 0) {
+                containerElement.innerHTML = `<div class="col-span-full py-12 text-center text-slate-500">No grid pages to display.</div>`;
+                return;
+            }
+
+            pagesList.forEach(page => {
+                const card = document.createElement('div');
+
+                // Identifies visual T page (235) and literal T center pages (217, 476)
+                const isTPage = (page.page_index === 235 || page.page_index === 217 || page.page_index === 476);
+
+                if (isTPage) {
+                    card.className = "bg-orange-950/40 rounded-xl overflow-hidden border-2 border-orange-500 shadow-lg shadow-orange-500/20 hover:border-orange-400 transition duration-200 flex flex-col";
+                } else {
+                    card.className = "bg-slate-800 rounded-xl overflow-hidden border border-slate-700/40 shadow-sm hover:border-teal-500/50 transition duration-200 flex flex-col";
+                }
+
+                card.setAttribute('data-index', page.page_index);
+                const centerCharLabel = page.center_character ? page.center_character : 'N/A';
+                const blocksCount = page.black_blocks ? page.black_blocks.length : 0;
+
+                let walkthroughHTML = '';
+                if (page.hidden_shape) {
+                    walkthroughHTML += `
+                        <div class="mt-2 bg-purple-950/80 border border-purple-800 rounded px-2 py-1 text-[9px] text-purple-300 font-bold">
+                            ⭐ Word Shape: "${page.hidden_shape.letter}" (Digit ${page.hidden_shape.digit} - ${page.hidden_shape.color_type})
+                        </div>
+                    `;
+                }
+                if (page.offset_vector) {
+                    walkthroughHTML += `
+                        <div class="mt-2 bg-blue-950/80 border border-blue-800 rounded px-2 py-1 text-[9px] text-blue-300 font-mono">
+                            🧭 Cross Shift: partner offset is ${page.offset_vector.index_diff} pages
+                        </div>
+                    `;
+                }
+                if (isTPage) {
+                    walkthroughHTML += `
+                        <div class="mt-2 bg-orange-950/80 border border-orange-800 rounded px-2 py-1 text-[9px] text-orange-300 font-bold">
+                            🔥 Target "T" Route Page
+                        </div>
+                    `;
+                }
+
+                card.innerHTML = `
+                    <div class="relative aspect-square bg-slate-950/50">
+                        <img src="rendered_pages/${page.image_filename}" alt="Page ${page.page_index}" class="w-full h-full object-contain" loading="lazy">
+                        <span class="absolute top-2 left-2 px-2 py-0.5 ${isTPage ? 'bg-orange-900 border-orange-500' : 'bg-slate-900/90 border-slate-700'} border rounded-md text-[10px] font-bold ${isTPage ? 'text-orange-200' : 'text-slate-300'}">#${page.page_index}</span>
+                    </div>
+                    <div class="p-3 flex-1 flex flex-col justify-between space-y-2">
+                        <div>
+                            <div class="flex justify-between items-center text-[10px] uppercase tracking-wider text-slate-400 font-bold">
+                                <span>Parity:</span>
+                                <span class="${page.parity_type === 'all_even' ? 'text-green-400' : page.parity_type === 'all_odd' ? 'text-amber-400' : 'text-slate-300'}">${page.parity_type.replace('_', ' ')}</span>
+                            </div>
+                            <div class="flex justify-between items-center text-[10px] uppercase tracking-wider text-slate-400 font-bold mt-1">
+                                <span>Center:</span>
+                                <span class="${isTPage ? 'text-orange-400' : 'text-teal-400'} font-black">${centerCharLabel}</span>
+                            </div>
+                            ${walkthroughHTML}
+                        </div>
+                        <div class="pt-2 border-t border-slate-700/40 flex justify-between items-center text-[10px] text-slate-400">
+                            <span>Blocks (█):</span>
+                            <span class="font-bold ${blocksCount > 0 ? 'text-rose-400' : 'text-slate-500'}">${blocksCount}</span>
+                        </div>
+                    </div>
+                `;
+                containerElement.appendChild(card);
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,5072 @@
+{
+    "0": {
+        "page_index": 0,
+        "image_filename": "page_0.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_0.png",
+        "parity_type": "metadata_page",
+        "center_character": null,
+        "black_blocks": []
+    },
+    "1": {
+        "page_index": 1,
+        "image_filename": "page_1.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_1.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "2": {
+        "page_index": 2,
+        "image_filename": "page_2.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_2.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "3": {
+        "page_index": 3,
+        "image_filename": "page_3.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_3.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "4": {
+        "page_index": 4,
+        "image_filename": "page_4.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_4.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "5": {
+        "page_index": 5,
+        "image_filename": "page_5.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_5.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "6": {
+        "page_index": 6,
+        "image_filename": "page_6.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_6.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "7": {
+        "page_index": 7,
+        "image_filename": "page_7.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_7.png",
+        "parity_type": "mix",
+        "center_character": "P",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 425,
+            "block_shift": "N/A"
+        }
+    },
+    "8": {
+        "page_index": 8,
+        "image_filename": "page_8.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_8.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "9": {
+        "page_index": 9,
+        "image_filename": "page_9.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_9.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "10": {
+        "page_index": 10,
+        "image_filename": "page_10.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_10.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "11": {
+        "page_index": 11,
+        "image_filename": "page_11.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_11.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "12": {
+        "page_index": 12,
+        "image_filename": "page_12.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_12.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "13": {
+        "page_index": 13,
+        "image_filename": "page_13.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_13.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "14": {
+        "page_index": 14,
+        "image_filename": "page_14.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_14.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "15": {
+        "page_index": 15,
+        "image_filename": "page_15.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_15.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "16": {
+        "page_index": 16,
+        "image_filename": "page_16.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_16.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "17": {
+        "page_index": 17,
+        "image_filename": "page_17.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_17.png",
+        "parity_type": "all_even",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "18": {
+        "page_index": 18,
+        "image_filename": "page_18.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_18.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "19": {
+        "page_index": 19,
+        "image_filename": "page_19.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_19.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "20": {
+        "page_index": 20,
+        "image_filename": "page_20.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_20.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "21": {
+        "page_index": 21,
+        "image_filename": "page_21.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_21.png",
+        "parity_type": "mix",
+        "center_character": "F",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 131,
+            "block_shift": "N/A"
+        }
+    },
+    "22": {
+        "page_index": 22,
+        "image_filename": "page_22.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_22.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "23": {
+        "page_index": 23,
+        "image_filename": "page_23.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_23.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "24": {
+        "page_index": 24,
+        "image_filename": "page_24.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_24.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "25": {
+        "page_index": 25,
+        "image_filename": "page_25.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_25.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "26": {
+        "page_index": 26,
+        "image_filename": "page_26.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_26.png",
+        "parity_type": "mix",
+        "center_character": "R",
+        "black_blocks": [],
+        "hidden_shape": {
+            "digit": 4,
+            "letter": "I",
+            "color_type": "WHITE (Even)"
+        },
+        "offset_vector": {
+            "index_diff": 266,
+            "block_shift": "N/A"
+        }
+    },
+    "27": {
+        "page_index": 27,
+        "image_filename": "page_27.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_27.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "28": {
+        "page_index": 28,
+        "image_filename": "page_28.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_28.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "29": {
+        "page_index": 29,
+        "image_filename": "page_29.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_29.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "30": {
+        "page_index": 30,
+        "image_filename": "page_30.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_30.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "31": {
+        "page_index": 31,
+        "image_filename": "page_31.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_31.png",
+        "parity_type": "all_even",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "32": {
+        "page_index": 32,
+        "image_filename": "page_32.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_32.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "33": {
+        "page_index": 33,
+        "image_filename": "page_33.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_33.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": [
+            {
+                "row": 6,
+                "col": 6
+            }
+        ]
+    },
+    "34": {
+        "page_index": 34,
+        "image_filename": "page_34.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_34.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "35": {
+        "page_index": 35,
+        "image_filename": "page_35.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_35.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "36": {
+        "page_index": 36,
+        "image_filename": "page_36.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_36.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "37": {
+        "page_index": 37,
+        "image_filename": "page_37.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_37.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "38": {
+        "page_index": 38,
+        "image_filename": "page_38.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_38.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": [
+            {
+                "row": 7,
+                "col": 10
+            }
+        ]
+    },
+    "39": {
+        "page_index": 39,
+        "image_filename": "page_39.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_39.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "40": {
+        "page_index": 40,
+        "image_filename": "page_40.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_40.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "41": {
+        "page_index": 41,
+        "image_filename": "page_41.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_41.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "42": {
+        "page_index": 42,
+        "image_filename": "page_42.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_42.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "43": {
+        "page_index": 43,
+        "image_filename": "page_43.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_43.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "44": {
+        "page_index": 44,
+        "image_filename": "page_44.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_44.png",
+        "parity_type": "mix",
+        "center_character": "J",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 430,
+            "block_shift": "N/A"
+        }
+    },
+    "45": {
+        "page_index": 45,
+        "image_filename": "page_45.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_45.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "46": {
+        "page_index": 46,
+        "image_filename": "page_46.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_46.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "47": {
+        "page_index": 47,
+        "image_filename": "page_47.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_47.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "48": {
+        "page_index": 48,
+        "image_filename": "page_48.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_48.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "49": {
+        "page_index": 49,
+        "image_filename": "page_49.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_49.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "50": {
+        "page_index": 50,
+        "image_filename": "page_50.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_50.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "51": {
+        "page_index": 51,
+        "image_filename": "page_51.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_51.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "52": {
+        "page_index": 52,
+        "image_filename": "page_52.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_52.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "53": {
+        "page_index": 53,
+        "image_filename": "page_53.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_53.png",
+        "parity_type": "all_even",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "54": {
+        "page_index": 54,
+        "image_filename": "page_54.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_54.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "55": {
+        "page_index": 55,
+        "image_filename": "page_55.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_55.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "56": {
+        "page_index": 56,
+        "image_filename": "page_56.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_56.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": [
+            {
+                "row": 4,
+                "col": 8
+            }
+        ],
+        "hidden_shape": {
+            "digit": 9,
+            "letter": "K",
+            "color_type": "BLACK (Odd)"
+        }
+    },
+    "57": {
+        "page_index": 57,
+        "image_filename": "page_57.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_57.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "58": {
+        "page_index": 58,
+        "image_filename": "page_58.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_58.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "59": {
+        "page_index": 59,
+        "image_filename": "page_59.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_59.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "60": {
+        "page_index": 60,
+        "image_filename": "page_60.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_60.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "61": {
+        "page_index": 61,
+        "image_filename": "page_61.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_61.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": [],
+        "hidden_shape": {
+            "digit": 3,
+            "letter": "L",
+            "color_type": "BLACK (Odd)"
+        }
+    },
+    "62": {
+        "page_index": 62,
+        "image_filename": "page_62.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_62.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "63": {
+        "page_index": 63,
+        "image_filename": "page_63.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_63.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "64": {
+        "page_index": 64,
+        "image_filename": "page_64.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_64.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "65": {
+        "page_index": 65,
+        "image_filename": "page_65.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_65.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "66": {
+        "page_index": 66,
+        "image_filename": "page_66.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_66.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "67": {
+        "page_index": 67,
+        "image_filename": "page_67.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_67.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "68": {
+        "page_index": 68,
+        "image_filename": "page_68.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_68.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": [
+            {
+                "row": 10,
+                "col": 10
+            }
+        ]
+    },
+    "69": {
+        "page_index": 69,
+        "image_filename": "page_69.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_69.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "70": {
+        "page_index": 70,
+        "image_filename": "page_70.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_70.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "71": {
+        "page_index": 71,
+        "image_filename": "page_71.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_71.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "72": {
+        "page_index": 72,
+        "image_filename": "page_72.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_72.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "73": {
+        "page_index": 73,
+        "image_filename": "page_73.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_73.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": [
+            {
+                "row": 7,
+                "col": 6
+            }
+        ]
+    },
+    "74": {
+        "page_index": 74,
+        "image_filename": "page_74.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_74.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "75": {
+        "page_index": 75,
+        "image_filename": "page_75.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_75.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "76": {
+        "page_index": 76,
+        "image_filename": "page_76.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_76.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "77": {
+        "page_index": 77,
+        "image_filename": "page_77.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_77.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "78": {
+        "page_index": 78,
+        "image_filename": "page_78.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_78.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "79": {
+        "page_index": 79,
+        "image_filename": "page_79.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_79.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "80": {
+        "page_index": 80,
+        "image_filename": "page_80.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_80.png",
+        "parity_type": "mix",
+        "center_character": "K",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 292,
+            "block_shift": "N/A"
+        }
+    },
+    "81": {
+        "page_index": 81,
+        "image_filename": "page_81.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_81.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "82": {
+        "page_index": 82,
+        "image_filename": "page_82.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_82.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "83": {
+        "page_index": 83,
+        "image_filename": "page_83.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_83.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "84": {
+        "page_index": 84,
+        "image_filename": "page_84.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_84.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "85": {
+        "page_index": 85,
+        "image_filename": "page_85.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_85.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "86": {
+        "page_index": 86,
+        "image_filename": "page_86.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_86.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "87": {
+        "page_index": 87,
+        "image_filename": "page_87.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_87.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "88": {
+        "page_index": 88,
+        "image_filename": "page_88.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_88.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "89": {
+        "page_index": 89,
+        "image_filename": "page_89.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_89.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "90": {
+        "page_index": 90,
+        "image_filename": "page_90.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_90.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "91": {
+        "page_index": 91,
+        "image_filename": "page_91.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_91.png",
+        "parity_type": "mix",
+        "center_character": "H",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 356,
+            "block_shift": "N/A"
+        }
+    },
+    "92": {
+        "page_index": 92,
+        "image_filename": "page_92.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_92.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "93": {
+        "page_index": 93,
+        "image_filename": "page_93.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_93.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "94": {
+        "page_index": 94,
+        "image_filename": "page_94.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_94.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "95": {
+        "page_index": 95,
+        "image_filename": "page_95.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_95.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "96": {
+        "page_index": 96,
+        "image_filename": "page_96.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_96.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "97": {
+        "page_index": 97,
+        "image_filename": "page_97.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_97.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": [],
+        "hidden_shape": {
+            "digit": 2,
+            "letter": "H",
+            "color_type": "WHITE (Even)"
+        }
+    },
+    "98": {
+        "page_index": 98,
+        "image_filename": "page_98.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_98.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "99": {
+        "page_index": 99,
+        "image_filename": "page_99.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_99.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "100": {
+        "page_index": 100,
+        "image_filename": "page_100.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_100.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "101": {
+        "page_index": 101,
+        "image_filename": "page_101.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_101.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "102": {
+        "page_index": 102,
+        "image_filename": "page_102.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_102.png",
+        "parity_type": "all_even",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "103": {
+        "page_index": 103,
+        "image_filename": "page_103.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_103.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "104": {
+        "page_index": 104,
+        "image_filename": "page_104.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_104.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "105": {
+        "page_index": 105,
+        "image_filename": "page_105.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_105.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": [
+            {
+                "row": 4,
+                "col": 6
+            }
+        ]
+    },
+    "106": {
+        "page_index": 106,
+        "image_filename": "page_106.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_106.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "107": {
+        "page_index": 107,
+        "image_filename": "page_107.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_107.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "108": {
+        "page_index": 108,
+        "image_filename": "page_108.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_108.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "109": {
+        "page_index": 109,
+        "image_filename": "page_109.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_109.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "110": {
+        "page_index": 110,
+        "image_filename": "page_110.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_110.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "111": {
+        "page_index": 111,
+        "image_filename": "page_111.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_111.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "112": {
+        "page_index": 112,
+        "image_filename": "page_112.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_112.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "113": {
+        "page_index": 113,
+        "image_filename": "page_113.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_113.png",
+        "parity_type": "mix",
+        "center_character": "W",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 172,
+            "block_shift": "N/A"
+        }
+    },
+    "114": {
+        "page_index": 114,
+        "image_filename": "page_114.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_114.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "115": {
+        "page_index": 115,
+        "image_filename": "page_115.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_115.png",
+        "parity_type": "all_even",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "116": {
+        "page_index": 116,
+        "image_filename": "page_116.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_116.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "117": {
+        "page_index": 117,
+        "image_filename": "page_117.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_117.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": [
+            {
+                "row": 5,
+                "col": 10
+            }
+        ]
+    },
+    "118": {
+        "page_index": 118,
+        "image_filename": "page_118.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_118.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "119": {
+        "page_index": 119,
+        "image_filename": "page_119.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_119.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "120": {
+        "page_index": 120,
+        "image_filename": "page_120.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_120.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "121": {
+        "page_index": 121,
+        "image_filename": "page_121.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_121.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "122": {
+        "page_index": 122,
+        "image_filename": "page_122.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_122.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "123": {
+        "page_index": 123,
+        "image_filename": "page_123.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_123.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "124": {
+        "page_index": 124,
+        "image_filename": "page_124.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_124.png",
+        "parity_type": "all_even",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "125": {
+        "page_index": 125,
+        "image_filename": "page_125.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_125.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "126": {
+        "page_index": 126,
+        "image_filename": "page_126.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_126.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "127": {
+        "page_index": 127,
+        "image_filename": "page_127.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_127.png",
+        "parity_type": "all_even",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "128": {
+        "page_index": 128,
+        "image_filename": "page_128.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_128.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "129": {
+        "page_index": 129,
+        "image_filename": "page_129.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_129.png",
+        "parity_type": "mix",
+        "center_character": "T",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 372,
+            "block_shift": "N/A"
+        }
+    },
+    "130": {
+        "page_index": 130,
+        "image_filename": "page_130.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_130.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "131": {
+        "page_index": 131,
+        "image_filename": "page_131.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_131.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "132": {
+        "page_index": 132,
+        "image_filename": "page_132.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_132.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "133": {
+        "page_index": 133,
+        "image_filename": "page_133.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_133.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": [
+            {
+                "row": 11,
+                "col": 10
+            }
+        ]
+    },
+    "134": {
+        "page_index": 134,
+        "image_filename": "page_134.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_134.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "135": {
+        "page_index": 135,
+        "image_filename": "page_135.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_135.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "136": {
+        "page_index": 136,
+        "image_filename": "page_136.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_136.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "137": {
+        "page_index": 137,
+        "image_filename": "page_137.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_137.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": [
+            {
+                "row": 12,
+                "col": 11
+            }
+        ]
+    },
+    "138": {
+        "page_index": 138,
+        "image_filename": "page_138.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_138.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "139": {
+        "page_index": 139,
+        "image_filename": "page_139.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_139.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "140": {
+        "page_index": 140,
+        "image_filename": "page_140.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_140.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "141": {
+        "page_index": 141,
+        "image_filename": "page_141.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_141.png",
+        "parity_type": "mix",
+        "center_character": "X",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 36,
+            "block_shift": "N/A"
+        }
+    },
+    "142": {
+        "page_index": 142,
+        "image_filename": "page_142.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_142.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "143": {
+        "page_index": 143,
+        "image_filename": "page_143.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_143.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "144": {
+        "page_index": 144,
+        "image_filename": "page_144.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_144.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "145": {
+        "page_index": 145,
+        "image_filename": "page_145.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_145.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "146": {
+        "page_index": 146,
+        "image_filename": "page_146.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_146.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "147": {
+        "page_index": 147,
+        "image_filename": "page_147.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_147.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": [],
+        "hidden_shape": {
+            "digit": 5,
+            "letter": "A",
+            "color_type": "BLACK (Odd)"
+        }
+    },
+    "148": {
+        "page_index": 148,
+        "image_filename": "page_148.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_148.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "149": {
+        "page_index": 149,
+        "image_filename": "page_149.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_149.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "150": {
+        "page_index": 150,
+        "image_filename": "page_150.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_150.png",
+        "parity_type": "all_even",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "151": {
+        "page_index": 151,
+        "image_filename": "page_151.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_151.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "152": {
+        "page_index": 152,
+        "image_filename": "page_152.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_152.png",
+        "parity_type": "mix",
+        "center_character": "F",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 131,
+            "block_shift": "N/A"
+        }
+    },
+    "153": {
+        "page_index": 153,
+        "image_filename": "page_153.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_153.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "154": {
+        "page_index": 154,
+        "image_filename": "page_154.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_154.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "155": {
+        "page_index": 155,
+        "image_filename": "page_155.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_155.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "156": {
+        "page_index": 156,
+        "image_filename": "page_156.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_156.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "157": {
+        "page_index": 157,
+        "image_filename": "page_157.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_157.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "158": {
+        "page_index": 158,
+        "image_filename": "page_158.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_158.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "159": {
+        "page_index": 159,
+        "image_filename": "page_159.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_159.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "160": {
+        "page_index": 160,
+        "image_filename": "page_160.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_160.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "161": {
+        "page_index": 161,
+        "image_filename": "page_161.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_161.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "162": {
+        "page_index": 162,
+        "image_filename": "page_162.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_162.png",
+        "parity_type": "mix",
+        "center_character": "N",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 60,
+            "block_shift": "N/A"
+        }
+    },
+    "163": {
+        "page_index": 163,
+        "image_filename": "page_163.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_163.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "164": {
+        "page_index": 164,
+        "image_filename": "page_164.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_164.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "165": {
+        "page_index": 165,
+        "image_filename": "page_165.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_165.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "166": {
+        "page_index": 166,
+        "image_filename": "page_166.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_166.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": [
+            {
+                "row": 4,
+                "col": 13
+            }
+        ]
+    },
+    "167": {
+        "page_index": 167,
+        "image_filename": "page_167.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_167.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "168": {
+        "page_index": 168,
+        "image_filename": "page_168.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_168.png",
+        "parity_type": "all_even",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "169": {
+        "page_index": 169,
+        "image_filename": "page_169.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_169.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "170": {
+        "page_index": 170,
+        "image_filename": "page_170.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_170.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "171": {
+        "page_index": 171,
+        "image_filename": "page_171.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_171.png",
+        "parity_type": "mix",
+        "center_character": "C",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 222,
+            "block_shift": "N/A"
+        }
+    },
+    "172": {
+        "page_index": 172,
+        "image_filename": "page_172.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_172.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "173": {
+        "page_index": 173,
+        "image_filename": "page_173.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_173.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "174": {
+        "page_index": 174,
+        "image_filename": "page_174.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_174.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "175": {
+        "page_index": 175,
+        "image_filename": "page_175.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_175.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "176": {
+        "page_index": 176,
+        "image_filename": "page_176.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_176.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "177": {
+        "page_index": 177,
+        "image_filename": "page_177.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_177.png",
+        "parity_type": "mix",
+        "center_character": "X",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 36,
+            "block_shift": "N/A"
+        }
+    },
+    "178": {
+        "page_index": 178,
+        "image_filename": "page_178.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_178.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "179": {
+        "page_index": 179,
+        "image_filename": "page_179.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_179.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "180": {
+        "page_index": 180,
+        "image_filename": "page_180.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_180.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "181": {
+        "page_index": 181,
+        "image_filename": "page_181.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_181.png",
+        "parity_type": "mix",
+        "center_character": "Q",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 119,
+            "block_shift": "N/A"
+        }
+    },
+    "182": {
+        "page_index": 182,
+        "image_filename": "page_182.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_182.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "183": {
+        "page_index": 183,
+        "image_filename": "page_183.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_183.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "184": {
+        "page_index": 184,
+        "image_filename": "page_184.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_184.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "185": {
+        "page_index": 185,
+        "image_filename": "page_185.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_185.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "186": {
+        "page_index": 186,
+        "image_filename": "page_186.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_186.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "187": {
+        "page_index": 187,
+        "image_filename": "page_187.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_187.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "188": {
+        "page_index": 188,
+        "image_filename": "page_188.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_188.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "189": {
+        "page_index": 189,
+        "image_filename": "page_189.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_189.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": [
+            {
+                "row": 4,
+                "col": 10
+            }
+        ]
+    },
+    "190": {
+        "page_index": 190,
+        "image_filename": "page_190.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_190.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "191": {
+        "page_index": 191,
+        "image_filename": "page_191.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_191.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "192": {
+        "page_index": 192,
+        "image_filename": "page_192.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_192.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "193": {
+        "page_index": 193,
+        "image_filename": "page_193.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_193.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "194": {
+        "page_index": 194,
+        "image_filename": "page_194.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_194.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "195": {
+        "page_index": 195,
+        "image_filename": "page_195.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_195.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "196": {
+        "page_index": 196,
+        "image_filename": "page_196.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_196.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "197": {
+        "page_index": 197,
+        "image_filename": "page_197.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_197.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "198": {
+        "page_index": 198,
+        "image_filename": "page_198.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_198.png",
+        "parity_type": "all_even",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "199": {
+        "page_index": 199,
+        "image_filename": "page_199.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_199.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "200": {
+        "page_index": 200,
+        "image_filename": "page_200.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_200.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "201": {
+        "page_index": 201,
+        "image_filename": "page_201.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_201.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "202": {
+        "page_index": 202,
+        "image_filename": "page_202.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_202.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "203": {
+        "page_index": 203,
+        "image_filename": "page_203.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_203.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "204": {
+        "page_index": 204,
+        "image_filename": "page_204.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_204.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "205": {
+        "page_index": 205,
+        "image_filename": "page_205.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_205.png",
+        "parity_type": "mix",
+        "center_character": "V",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 287,
+            "block_shift": "N/A"
+        }
+    },
+    "206": {
+        "page_index": 206,
+        "image_filename": "page_206.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_206.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "207": {
+        "page_index": 207,
+        "image_filename": "page_207.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_207.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "208": {
+        "page_index": 208,
+        "image_filename": "page_208.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_208.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "209": {
+        "page_index": 209,
+        "image_filename": "page_209.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_209.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": [
+            {
+                "row": 4,
+                "col": 4
+            }
+        ]
+    },
+    "210": {
+        "page_index": 210,
+        "image_filename": "page_210.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_210.png",
+        "parity_type": "all_even",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "211": {
+        "page_index": 211,
+        "image_filename": "page_211.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_211.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "212": {
+        "page_index": 212,
+        "image_filename": "page_212.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_212.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "213": {
+        "page_index": 213,
+        "image_filename": "page_213.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_213.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "214": {
+        "page_index": 214,
+        "image_filename": "page_214.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_214.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "215": {
+        "page_index": 215,
+        "image_filename": "page_215.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_215.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "216": {
+        "page_index": 216,
+        "image_filename": "page_216.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_216.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": [
+            {
+                "row": 12,
+                "col": 4
+            }
+        ]
+    },
+    "217": {
+        "page_index": 217,
+        "image_filename": "page_217.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_217.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "218": {
+        "page_index": 218,
+        "image_filename": "page_218.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_218.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "219": {
+        "page_index": 219,
+        "image_filename": "page_219.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_219.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "220": {
+        "page_index": 220,
+        "image_filename": "page_220.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_220.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "221": {
+        "page_index": 221,
+        "image_filename": "page_221.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_221.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "222": {
+        "page_index": 222,
+        "image_filename": "page_222.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_222.png",
+        "parity_type": "mix",
+        "center_character": "N",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 60,
+            "block_shift": "N/A"
+        }
+    },
+    "223": {
+        "page_index": 223,
+        "image_filename": "page_223.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_223.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "224": {
+        "page_index": 224,
+        "image_filename": "page_224.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_224.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "225": {
+        "page_index": 225,
+        "image_filename": "page_225.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_225.png",
+        "parity_type": "all_even",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "226": {
+        "page_index": 226,
+        "image_filename": "page_226.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_226.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "227": {
+        "page_index": 227,
+        "image_filename": "page_227.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_227.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "228": {
+        "page_index": 228,
+        "image_filename": "page_228.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_228.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": [
+            {
+                "row": 8,
+                "col": 10
+            }
+        ]
+    },
+    "229": {
+        "page_index": 229,
+        "image_filename": "page_229.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_229.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "230": {
+        "page_index": 230,
+        "image_filename": "page_230.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_230.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "231": {
+        "page_index": 231,
+        "image_filename": "page_231.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_231.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "232": {
+        "page_index": 232,
+        "image_filename": "page_232.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_232.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "233": {
+        "page_index": 233,
+        "image_filename": "page_233.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_233.png",
+        "parity_type": "mix",
+        "center_character": "D",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 167,
+            "block_shift": "N/A"
+        }
+    },
+    "234": {
+        "page_index": 234,
+        "image_filename": "page_234.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_234.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "235": {
+        "page_index": 235,
+        "image_filename": "page_235.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_235.png",
+        "parity_type": "all_even",
+        "center_character": "4",
+        "black_blocks": [],
+        "hidden_shape": {
+            "digit": 6,
+            "letter": "T",
+            "color_type": "WHITE (Even)"
+        }
+    },
+    "236": {
+        "page_index": 236,
+        "image_filename": "page_236.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_236.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "237": {
+        "page_index": 237,
+        "image_filename": "page_237.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_237.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "238": {
+        "page_index": 238,
+        "image_filename": "page_238.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_238.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "239": {
+        "page_index": 239,
+        "image_filename": "page_239.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_239.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": [
+            {
+                "row": 5,
+                "col": 3
+            }
+        ]
+    },
+    "240": {
+        "page_index": 240,
+        "image_filename": "page_240.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_240.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "241": {
+        "page_index": 241,
+        "image_filename": "page_241.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_241.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "242": {
+        "page_index": 242,
+        "image_filename": "page_242.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_242.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "243": {
+        "page_index": 243,
+        "image_filename": "page_243.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_243.png",
+        "parity_type": "mix",
+        "center_character": "A",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 318,
+            "block_shift": "N/A"
+        }
+    },
+    "244": {
+        "page_index": 244,
+        "image_filename": "page_244.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_244.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "245": {
+        "page_index": 245,
+        "image_filename": "page_245.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_245.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "246": {
+        "page_index": 246,
+        "image_filename": "page_246.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_246.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "247": {
+        "page_index": 247,
+        "image_filename": "page_247.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_247.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "248": {
+        "page_index": 248,
+        "image_filename": "page_248.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_248.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "249": {
+        "page_index": 249,
+        "image_filename": "page_249.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_249.png",
+        "parity_type": "mix",
+        "center_character": "U",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 77,
+            "block_shift": "N/A"
+        }
+    },
+    "250": {
+        "page_index": 250,
+        "image_filename": "page_250.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_250.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "251": {
+        "page_index": 251,
+        "image_filename": "page_251.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_251.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "252": {
+        "page_index": 252,
+        "image_filename": "page_252.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_252.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "253": {
+        "page_index": 253,
+        "image_filename": "page_253.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_253.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "254": {
+        "page_index": 254,
+        "image_filename": "page_254.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_254.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "255": {
+        "page_index": 255,
+        "image_filename": "page_255.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_255.png",
+        "parity_type": "mix",
+        "center_character": "S",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 108,
+            "block_shift": "N/A"
+        }
+    },
+    "256": {
+        "page_index": 256,
+        "image_filename": "page_256.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_256.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "257": {
+        "page_index": 257,
+        "image_filename": "page_257.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_257.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "258": {
+        "page_index": 258,
+        "image_filename": "page_258.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_258.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "259": {
+        "page_index": 259,
+        "image_filename": "page_259.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_259.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "260": {
+        "page_index": 260,
+        "image_filename": "page_260.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_260.png",
+        "parity_type": "all_even",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "261": {
+        "page_index": 261,
+        "image_filename": "page_261.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_261.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "262": {
+        "page_index": 262,
+        "image_filename": "page_262.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_262.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "263": {
+        "page_index": 263,
+        "image_filename": "page_263.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_263.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "264": {
+        "page_index": 264,
+        "image_filename": "page_264.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_264.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "265": {
+        "page_index": 265,
+        "image_filename": "page_265.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_265.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "266": {
+        "page_index": 266,
+        "image_filename": "page_266.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_266.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "267": {
+        "page_index": 267,
+        "image_filename": "page_267.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_267.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "268": {
+        "page_index": 268,
+        "image_filename": "page_268.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_268.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "269": {
+        "page_index": 269,
+        "image_filename": "page_269.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_269.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "270": {
+        "page_index": 270,
+        "image_filename": "page_270.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_270.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "271": {
+        "page_index": 271,
+        "image_filename": "page_271.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_271.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "272": {
+        "page_index": 272,
+        "image_filename": "page_272.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_272.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "273": {
+        "page_index": 273,
+        "image_filename": "page_273.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_273.png",
+        "parity_type": "mix",
+        "center_character": "G",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 180,
+            "block_shift": "N/A"
+        }
+    },
+    "274": {
+        "page_index": 274,
+        "image_filename": "page_274.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_274.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "275": {
+        "page_index": 275,
+        "image_filename": "page_275.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_275.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "276": {
+        "page_index": 276,
+        "image_filename": "page_276.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_276.png",
+        "parity_type": "all_even",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "277": {
+        "page_index": 277,
+        "image_filename": "page_277.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_277.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "278": {
+        "page_index": 278,
+        "image_filename": "page_278.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_278.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "279": {
+        "page_index": 279,
+        "image_filename": "page_279.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_279.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "280": {
+        "page_index": 280,
+        "image_filename": "page_280.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_280.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "281": {
+        "page_index": 281,
+        "image_filename": "page_281.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_281.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "282": {
+        "page_index": 282,
+        "image_filename": "page_282.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_282.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "283": {
+        "page_index": 283,
+        "image_filename": "page_283.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_283.png",
+        "parity_type": "all_even",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "284": {
+        "page_index": 284,
+        "image_filename": "page_284.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_284.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "285": {
+        "page_index": 285,
+        "image_filename": "page_285.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_285.png",
+        "parity_type": "mix",
+        "center_character": "W",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 172,
+            "block_shift": "N/A"
+        }
+    },
+    "286": {
+        "page_index": 286,
+        "image_filename": "page_286.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_286.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "287": {
+        "page_index": 287,
+        "image_filename": "page_287.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_287.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "288": {
+        "page_index": 288,
+        "image_filename": "page_288.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_288.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "289": {
+        "page_index": 289,
+        "image_filename": "page_289.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_289.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "290": {
+        "page_index": 290,
+        "image_filename": "page_290.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_290.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "291": {
+        "page_index": 291,
+        "image_filename": "page_291.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_291.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "292": {
+        "page_index": 292,
+        "image_filename": "page_292.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_292.png",
+        "parity_type": "mix",
+        "center_character": "R",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 266,
+            "block_shift": "N/A"
+        }
+    },
+    "293": {
+        "page_index": 293,
+        "image_filename": "page_293.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_293.png",
+        "parity_type": "all_even",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "294": {
+        "page_index": 294,
+        "image_filename": "page_294.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_294.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "295": {
+        "page_index": 295,
+        "image_filename": "page_295.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_295.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "296": {
+        "page_index": 296,
+        "image_filename": "page_296.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_296.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "297": {
+        "page_index": 297,
+        "image_filename": "page_297.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_297.png",
+        "parity_type": "all_even",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "298": {
+        "page_index": 298,
+        "image_filename": "page_298.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_298.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "299": {
+        "page_index": 299,
+        "image_filename": "page_299.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_299.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "300": {
+        "page_index": 300,
+        "image_filename": "page_300.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_300.png",
+        "parity_type": "mix",
+        "center_character": "Q",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 119,
+            "block_shift": "N/A"
+        }
+    },
+    "301": {
+        "page_index": 301,
+        "image_filename": "page_301.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_301.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "302": {
+        "page_index": 302,
+        "image_filename": "page_302.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_302.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "303": {
+        "page_index": 303,
+        "image_filename": "page_303.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_303.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "304": {
+        "page_index": 304,
+        "image_filename": "page_304.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_304.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "305": {
+        "page_index": 305,
+        "image_filename": "page_305.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_305.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "306": {
+        "page_index": 306,
+        "image_filename": "page_306.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_306.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "307": {
+        "page_index": 307,
+        "image_filename": "page_307.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_307.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "308": {
+        "page_index": 308,
+        "image_filename": "page_308.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_308.png",
+        "parity_type": "all_even",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "309": {
+        "page_index": 309,
+        "image_filename": "page_309.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_309.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "310": {
+        "page_index": 310,
+        "image_filename": "page_310.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_310.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "311": {
+        "page_index": 311,
+        "image_filename": "page_311.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_311.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "312": {
+        "page_index": 312,
+        "image_filename": "page_312.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_312.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "313": {
+        "page_index": 313,
+        "image_filename": "page_313.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_313.png",
+        "parity_type": "all_even",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "314": {
+        "page_index": 314,
+        "image_filename": "page_314.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_314.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "315": {
+        "page_index": 315,
+        "image_filename": "page_315.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_315.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": [
+            {
+                "row": 9,
+                "col": 10
+            }
+        ]
+    },
+    "316": {
+        "page_index": 316,
+        "image_filename": "page_316.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_316.png",
+        "parity_type": "all_even",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "317": {
+        "page_index": 317,
+        "image_filename": "page_317.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_317.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "318": {
+        "page_index": 318,
+        "image_filename": "page_318.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_318.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "319": {
+        "page_index": 319,
+        "image_filename": "page_319.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_319.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "320": {
+        "page_index": 320,
+        "image_filename": "page_320.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_320.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "321": {
+        "page_index": 321,
+        "image_filename": "page_321.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_321.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "322": {
+        "page_index": 322,
+        "image_filename": "page_322.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_322.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "323": {
+        "page_index": 323,
+        "image_filename": "page_323.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_323.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "324": {
+        "page_index": 324,
+        "image_filename": "page_324.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_324.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "325": {
+        "page_index": 325,
+        "image_filename": "page_325.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_325.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "326": {
+        "page_index": 326,
+        "image_filename": "page_326.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_326.png",
+        "parity_type": "mix",
+        "center_character": "U",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 77,
+            "block_shift": "N/A"
+        }
+    },
+    "327": {
+        "page_index": 327,
+        "image_filename": "page_327.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_327.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "328": {
+        "page_index": 328,
+        "image_filename": "page_328.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_328.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "329": {
+        "page_index": 329,
+        "image_filename": "page_329.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_329.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "330": {
+        "page_index": 330,
+        "image_filename": "page_330.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_330.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "331": {
+        "page_index": 331,
+        "image_filename": "page_331.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_331.png",
+        "parity_type": "mix",
+        "center_character": "B",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 193,
+            "block_shift": "N/A"
+        }
+    },
+    "332": {
+        "page_index": 332,
+        "image_filename": "page_332.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_332.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "333": {
+        "page_index": 333,
+        "image_filename": "page_333.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_333.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "334": {
+        "page_index": 334,
+        "image_filename": "page_334.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_334.png",
+        "parity_type": "all_even",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "335": {
+        "page_index": 335,
+        "image_filename": "page_335.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_335.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "336": {
+        "page_index": 336,
+        "image_filename": "page_336.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_336.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "337": {
+        "page_index": 337,
+        "image_filename": "page_337.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_337.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "338": {
+        "page_index": 338,
+        "image_filename": "page_338.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_338.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "339": {
+        "page_index": 339,
+        "image_filename": "page_339.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_339.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "340": {
+        "page_index": 340,
+        "image_filename": "page_340.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_340.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "341": {
+        "page_index": 341,
+        "image_filename": "page_341.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_341.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "342": {
+        "page_index": 342,
+        "image_filename": "page_342.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_342.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "343": {
+        "page_index": 343,
+        "image_filename": "page_343.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_343.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "344": {
+        "page_index": 344,
+        "image_filename": "page_344.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_344.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "345": {
+        "page_index": 345,
+        "image_filename": "page_345.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_345.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "346": {
+        "page_index": 346,
+        "image_filename": "page_346.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_346.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "347": {
+        "page_index": 347,
+        "image_filename": "page_347.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_347.png",
+        "parity_type": "mix",
+        "center_character": "I",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 137,
+            "block_shift": "N/A"
+        }
+    },
+    "348": {
+        "page_index": 348,
+        "image_filename": "page_348.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_348.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "349": {
+        "page_index": 349,
+        "image_filename": "page_349.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_349.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "350": {
+        "page_index": 350,
+        "image_filename": "page_350.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_350.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "351": {
+        "page_index": 351,
+        "image_filename": "page_351.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_351.png",
+        "parity_type": "mix",
+        "center_character": "E",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 62,
+            "block_shift": "N/A"
+        }
+    },
+    "352": {
+        "page_index": 352,
+        "image_filename": "page_352.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_352.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "353": {
+        "page_index": 353,
+        "image_filename": "page_353.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_353.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "354": {
+        "page_index": 354,
+        "image_filename": "page_354.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_354.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "355": {
+        "page_index": 355,
+        "image_filename": "page_355.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_355.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": [
+            {
+                "row": 4,
+                "col": 12
+            }
+        ]
+    },
+    "356": {
+        "page_index": 356,
+        "image_filename": "page_356.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_356.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "357": {
+        "page_index": 357,
+        "image_filename": "page_357.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_357.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "358": {
+        "page_index": 358,
+        "image_filename": "page_358.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_358.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "359": {
+        "page_index": 359,
+        "image_filename": "page_359.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_359.png",
+        "parity_type": "mix",
+        "center_character": "O",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 224,
+            "block_shift": "N/A"
+        }
+    },
+    "360": {
+        "page_index": 360,
+        "image_filename": "page_360.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_360.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "361": {
+        "page_index": 361,
+        "image_filename": "page_361.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_361.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "362": {
+        "page_index": 362,
+        "image_filename": "page_362.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_362.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "363": {
+        "page_index": 363,
+        "image_filename": "page_363.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_363.png",
+        "parity_type": "mix",
+        "center_character": "S",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 108,
+            "block_shift": "N/A"
+        }
+    },
+    "364": {
+        "page_index": 364,
+        "image_filename": "page_364.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_364.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "365": {
+        "page_index": 365,
+        "image_filename": "page_365.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_365.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "366": {
+        "page_index": 366,
+        "image_filename": "page_366.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_366.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "367": {
+        "page_index": 367,
+        "image_filename": "page_367.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_367.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "368": {
+        "page_index": 368,
+        "image_filename": "page_368.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_368.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "369": {
+        "page_index": 369,
+        "image_filename": "page_369.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_369.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "370": {
+        "page_index": 370,
+        "image_filename": "page_370.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_370.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "371": {
+        "page_index": 371,
+        "image_filename": "page_371.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_371.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "372": {
+        "page_index": 372,
+        "image_filename": "page_372.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_372.png",
+        "parity_type": "mix",
+        "center_character": "K",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 292,
+            "block_shift": "N/A"
+        }
+    },
+    "373": {
+        "page_index": 373,
+        "image_filename": "page_373.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_373.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "374": {
+        "page_index": 374,
+        "image_filename": "page_374.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_374.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "375": {
+        "page_index": 375,
+        "image_filename": "page_375.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_375.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "376": {
+        "page_index": 376,
+        "image_filename": "page_376.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_376.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "377": {
+        "page_index": 377,
+        "image_filename": "page_377.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_377.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "378": {
+        "page_index": 378,
+        "image_filename": "page_378.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_378.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "379": {
+        "page_index": 379,
+        "image_filename": "page_379.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_379.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "380": {
+        "page_index": 380,
+        "image_filename": "page_380.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_380.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": [],
+        "hidden_shape": {
+            "digit": 8,
+            "letter": "E",
+            "color_type": "WHITE (Even)"
+        }
+    },
+    "381": {
+        "page_index": 381,
+        "image_filename": "page_381.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_381.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "382": {
+        "page_index": 382,
+        "image_filename": "page_382.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_382.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "383": {
+        "page_index": 383,
+        "image_filename": "page_383.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_383.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "384": {
+        "page_index": 384,
+        "image_filename": "page_384.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_384.png",
+        "parity_type": "mix",
+        "center_character": "M",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 56,
+            "block_shift": "N/A"
+        }
+    },
+    "385": {
+        "page_index": 385,
+        "image_filename": "page_385.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_385.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "386": {
+        "page_index": 386,
+        "image_filename": "page_386.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_386.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "387": {
+        "page_index": 387,
+        "image_filename": "page_387.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_387.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "388": {
+        "page_index": 388,
+        "image_filename": "page_388.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_388.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "389": {
+        "page_index": 389,
+        "image_filename": "page_389.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_389.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "390": {
+        "page_index": 390,
+        "image_filename": "page_390.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_390.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "391": {
+        "page_index": 391,
+        "image_filename": "page_391.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_391.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "392": {
+        "page_index": 392,
+        "image_filename": "page_392.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_392.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "393": {
+        "page_index": 393,
+        "image_filename": "page_393.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_393.png",
+        "parity_type": "mix",
+        "center_character": "C",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 222,
+            "block_shift": "N/A"
+        }
+    },
+    "394": {
+        "page_index": 394,
+        "image_filename": "page_394.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_394.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "395": {
+        "page_index": 395,
+        "image_filename": "page_395.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_395.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "396": {
+        "page_index": 396,
+        "image_filename": "page_396.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_396.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "397": {
+        "page_index": 397,
+        "image_filename": "page_397.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_397.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "398": {
+        "page_index": 398,
+        "image_filename": "page_398.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_398.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "399": {
+        "page_index": 399,
+        "image_filename": "page_399.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_399.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "400": {
+        "page_index": 400,
+        "image_filename": "page_400.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_400.png",
+        "parity_type": "mix",
+        "center_character": "D",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 167,
+            "block_shift": "N/A"
+        }
+    },
+    "401": {
+        "page_index": 401,
+        "image_filename": "page_401.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_401.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "402": {
+        "page_index": 402,
+        "image_filename": "page_402.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_402.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "403": {
+        "page_index": 403,
+        "image_filename": "page_403.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_403.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "404": {
+        "page_index": 404,
+        "image_filename": "page_404.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_404.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "405": {
+        "page_index": 405,
+        "image_filename": "page_405.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_405.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "406": {
+        "page_index": 406,
+        "image_filename": "page_406.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_406.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "407": {
+        "page_index": 407,
+        "image_filename": "page_407.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_407.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": [
+            {
+                "row": 4,
+                "col": 5
+            }
+        ]
+    },
+    "408": {
+        "page_index": 408,
+        "image_filename": "page_408.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_408.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "409": {
+        "page_index": 409,
+        "image_filename": "page_409.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_409.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "410": {
+        "page_index": 410,
+        "image_filename": "page_410.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_410.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "411": {
+        "page_index": 411,
+        "image_filename": "page_411.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_411.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "412": {
+        "page_index": 412,
+        "image_filename": "page_412.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_412.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "413": {
+        "page_index": 413,
+        "image_filename": "page_413.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_413.png",
+        "parity_type": "mix",
+        "center_character": "E",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 62,
+            "block_shift": "N/A"
+        }
+    },
+    "414": {
+        "page_index": 414,
+        "image_filename": "page_414.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_414.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "415": {
+        "page_index": 415,
+        "image_filename": "page_415.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_415.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": [],
+        "hidden_shape": {
+            "digit": 0,
+            "letter": "W",
+            "color_type": "WHITE (Even)"
+        }
+    },
+    "416": {
+        "page_index": 416,
+        "image_filename": "page_416.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_416.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "417": {
+        "page_index": 417,
+        "image_filename": "page_417.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_417.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "418": {
+        "page_index": 418,
+        "image_filename": "page_418.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_418.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": [],
+        "hidden_shape": {
+            "digit": 7,
+            "letter": "C",
+            "color_type": "BLACK (Odd)"
+        }
+    },
+    "419": {
+        "page_index": 419,
+        "image_filename": "page_419.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_419.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "420": {
+        "page_index": 420,
+        "image_filename": "page_420.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_420.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": [
+            {
+                "row": 4,
+                "col": 7
+            }
+        ]
+    },
+    "421": {
+        "page_index": 421,
+        "image_filename": "page_421.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_421.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "422": {
+        "page_index": 422,
+        "image_filename": "page_422.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_422.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "423": {
+        "page_index": 423,
+        "image_filename": "page_423.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_423.png",
+        "parity_type": "all_even",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "424": {
+        "page_index": 424,
+        "image_filename": "page_424.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_424.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "425": {
+        "page_index": 425,
+        "image_filename": "page_425.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_425.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "426": {
+        "page_index": 426,
+        "image_filename": "page_426.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_426.png",
+        "parity_type": "all_even",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "427": {
+        "page_index": 427,
+        "image_filename": "page_427.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_427.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "428": {
+        "page_index": 428,
+        "image_filename": "page_428.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_428.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "429": {
+        "page_index": 429,
+        "image_filename": "page_429.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_429.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "430": {
+        "page_index": 430,
+        "image_filename": "page_430.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_430.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "431": {
+        "page_index": 431,
+        "image_filename": "page_431.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_431.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "432": {
+        "page_index": 432,
+        "image_filename": "page_432.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_432.png",
+        "parity_type": "mix",
+        "center_character": "P",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 425,
+            "block_shift": "N/A"
+        }
+    },
+    "433": {
+        "page_index": 433,
+        "image_filename": "page_433.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_433.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "434": {
+        "page_index": 434,
+        "image_filename": "page_434.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_434.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "435": {
+        "page_index": 435,
+        "image_filename": "page_435.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_435.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "436": {
+        "page_index": 436,
+        "image_filename": "page_436.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_436.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": [
+            {
+                "row": 4,
+                "col": 11
+            }
+        ]
+    },
+    "437": {
+        "page_index": 437,
+        "image_filename": "page_437.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_437.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "438": {
+        "page_index": 438,
+        "image_filename": "page_438.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_438.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "439": {
+        "page_index": 439,
+        "image_filename": "page_439.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_439.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "440": {
+        "page_index": 440,
+        "image_filename": "page_440.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_440.png",
+        "parity_type": "mix",
+        "center_character": "M",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 56,
+            "block_shift": "N/A"
+        }
+    },
+    "441": {
+        "page_index": 441,
+        "image_filename": "page_441.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_441.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "442": {
+        "page_index": 442,
+        "image_filename": "page_442.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_442.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "443": {
+        "page_index": 443,
+        "image_filename": "page_443.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_443.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "444": {
+        "page_index": 444,
+        "image_filename": "page_444.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_444.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "445": {
+        "page_index": 445,
+        "image_filename": "page_445.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_445.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "446": {
+        "page_index": 446,
+        "image_filename": "page_446.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_446.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "447": {
+        "page_index": 447,
+        "image_filename": "page_447.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_447.png",
+        "parity_type": "mix",
+        "center_character": "H",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 356,
+            "block_shift": "N/A"
+        }
+    },
+    "448": {
+        "page_index": 448,
+        "image_filename": "page_448.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_448.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "449": {
+        "page_index": 449,
+        "image_filename": "page_449.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_449.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "450": {
+        "page_index": 450,
+        "image_filename": "page_450.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_450.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "451": {
+        "page_index": 451,
+        "image_filename": "page_451.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_451.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "452": {
+        "page_index": 452,
+        "image_filename": "page_452.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_452.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "453": {
+        "page_index": 453,
+        "image_filename": "page_453.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_453.png",
+        "parity_type": "mix",
+        "center_character": "G",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 180,
+            "block_shift": "N/A"
+        }
+    },
+    "454": {
+        "page_index": 454,
+        "image_filename": "page_454.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_454.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "455": {
+        "page_index": 455,
+        "image_filename": "page_455.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_455.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "456": {
+        "page_index": 456,
+        "image_filename": "page_456.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_456.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "457": {
+        "page_index": 457,
+        "image_filename": "page_457.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_457.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "458": {
+        "page_index": 458,
+        "image_filename": "page_458.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_458.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "459": {
+        "page_index": 459,
+        "image_filename": "page_459.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_459.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "460": {
+        "page_index": 460,
+        "image_filename": "page_460.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_460.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": [
+            {
+                "row": 11,
+                "col": 4
+            }
+        ]
+    },
+    "461": {
+        "page_index": 461,
+        "image_filename": "page_461.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_461.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "462": {
+        "page_index": 462,
+        "image_filename": "page_462.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_462.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "463": {
+        "page_index": 463,
+        "image_filename": "page_463.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_463.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "464": {
+        "page_index": 464,
+        "image_filename": "page_464.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_464.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "465": {
+        "page_index": 465,
+        "image_filename": "page_465.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_465.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "466": {
+        "page_index": 466,
+        "image_filename": "page_466.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_466.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": [
+            {
+                "row": 8,
+                "col": 6
+            }
+        ]
+    },
+    "467": {
+        "page_index": 467,
+        "image_filename": "page_467.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_467.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "468": {
+        "page_index": 468,
+        "image_filename": "page_468.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_468.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "469": {
+        "page_index": 469,
+        "image_filename": "page_469.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_469.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "470": {
+        "page_index": 470,
+        "image_filename": "page_470.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_470.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "471": {
+        "page_index": 471,
+        "image_filename": "page_471.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_471.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "472": {
+        "page_index": 472,
+        "image_filename": "page_472.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_472.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "473": {
+        "page_index": 473,
+        "image_filename": "page_473.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_473.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "474": {
+        "page_index": 474,
+        "image_filename": "page_474.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_474.png",
+        "parity_type": "mix",
+        "center_character": "J",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 430,
+            "block_shift": "N/A"
+        }
+    },
+    "475": {
+        "page_index": 475,
+        "image_filename": "page_475.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_475.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "476": {
+        "page_index": 476,
+        "image_filename": "page_476.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_476.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "477": {
+        "page_index": 477,
+        "image_filename": "page_477.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_477.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "478": {
+        "page_index": 478,
+        "image_filename": "page_478.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_478.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "479": {
+        "page_index": 479,
+        "image_filename": "page_479.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_479.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "480": {
+        "page_index": 480,
+        "image_filename": "page_480.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_480.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "481": {
+        "page_index": 481,
+        "image_filename": "page_481.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_481.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "482": {
+        "page_index": 482,
+        "image_filename": "page_482.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_482.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "483": {
+        "page_index": 483,
+        "image_filename": "page_483.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_483.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "484": {
+        "page_index": 484,
+        "image_filename": "page_484.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_484.png",
+        "parity_type": "mix",
+        "center_character": "I",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 137,
+            "block_shift": "N/A"
+        }
+    },
+    "485": {
+        "page_index": 485,
+        "image_filename": "page_485.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_485.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "486": {
+        "page_index": 486,
+        "image_filename": "page_486.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_486.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "487": {
+        "page_index": 487,
+        "image_filename": "page_487.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_487.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "488": {
+        "page_index": 488,
+        "image_filename": "page_488.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_488.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": [
+            {
+                "row": 9,
+                "col": 5
+            }
+        ]
+    },
+    "489": {
+        "page_index": 489,
+        "image_filename": "page_489.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_489.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "490": {
+        "page_index": 490,
+        "image_filename": "page_490.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_490.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "491": {
+        "page_index": 491,
+        "image_filename": "page_491.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_491.png",
+        "parity_type": "all_even",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "492": {
+        "page_index": 492,
+        "image_filename": "page_492.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_492.png",
+        "parity_type": "mix",
+        "center_character": "V",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 287,
+            "block_shift": "N/A"
+        }
+    },
+    "493": {
+        "page_index": 493,
+        "image_filename": "page_493.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_493.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "494": {
+        "page_index": 494,
+        "image_filename": "page_494.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_494.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "495": {
+        "page_index": 495,
+        "image_filename": "page_495.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_495.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "496": {
+        "page_index": 496,
+        "image_filename": "page_496.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_496.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "497": {
+        "page_index": 497,
+        "image_filename": "page_497.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_497.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "498": {
+        "page_index": 498,
+        "image_filename": "page_498.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_498.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "499": {
+        "page_index": 499,
+        "image_filename": "page_499.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_499.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "500": {
+        "page_index": 500,
+        "image_filename": "page_500.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_500.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "501": {
+        "page_index": 501,
+        "image_filename": "page_501.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_501.png",
+        "parity_type": "mix",
+        "center_character": "T",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 372,
+            "block_shift": "N/A"
+        }
+    },
+    "502": {
+        "page_index": 502,
+        "image_filename": "page_502.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_502.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "503": {
+        "page_index": 503,
+        "image_filename": "page_503.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_503.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "504": {
+        "page_index": 504,
+        "image_filename": "page_504.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_504.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "505": {
+        "page_index": 505,
+        "image_filename": "page_505.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_505.png",
+        "parity_type": "mix",
+        "center_character": "L",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 74,
+            "block_shift": "N/A"
+        }
+    },
+    "506": {
+        "page_index": 506,
+        "image_filename": "page_506.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_506.png",
+        "parity_type": "all_even",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "507": {
+        "page_index": 507,
+        "image_filename": "page_507.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_507.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "508": {
+        "page_index": 508,
+        "image_filename": "page_508.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_508.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "509": {
+        "page_index": 509,
+        "image_filename": "page_509.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_509.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "510": {
+        "page_index": 510,
+        "image_filename": "page_510.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_510.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "511": {
+        "page_index": 511,
+        "image_filename": "page_511.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_511.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "512": {
+        "page_index": 512,
+        "image_filename": "page_512.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_512.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "513": {
+        "page_index": 513,
+        "image_filename": "page_513.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_513.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "514": {
+        "page_index": 514,
+        "image_filename": "page_514.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_514.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "515": {
+        "page_index": 515,
+        "image_filename": "page_515.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_515.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "516": {
+        "page_index": 516,
+        "image_filename": "page_516.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_516.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "517": {
+        "page_index": 517,
+        "image_filename": "page_517.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_517.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "518": {
+        "page_index": 518,
+        "image_filename": "page_518.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_518.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "519": {
+        "page_index": 519,
+        "image_filename": "page_519.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_519.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "520": {
+        "page_index": 520,
+        "image_filename": "page_520.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_520.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "521": {
+        "page_index": 521,
+        "image_filename": "page_521.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_521.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": [],
+        "hidden_shape": {
+            "digit": 1,
+            "letter": "B",
+            "color_type": "BLACK (Odd)"
+        }
+    },
+    "522": {
+        "page_index": 522,
+        "image_filename": "page_522.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_522.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "523": {
+        "page_index": 523,
+        "image_filename": "page_523.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_523.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "524": {
+        "page_index": 524,
+        "image_filename": "page_524.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_524.png",
+        "parity_type": "mix",
+        "center_character": "B",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 193,
+            "block_shift": "N/A"
+        }
+    },
+    "525": {
+        "page_index": 525,
+        "image_filename": "page_525.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_525.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "526": {
+        "page_index": 526,
+        "image_filename": "page_526.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_526.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "527": {
+        "page_index": 527,
+        "image_filename": "page_527.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_527.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "528": {
+        "page_index": 528,
+        "image_filename": "page_528.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_528.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "529": {
+        "page_index": 529,
+        "image_filename": "page_529.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_529.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "530": {
+        "page_index": 530,
+        "image_filename": "page_530.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_530.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": [
+            {
+                "row": 10,
+                "col": 5
+            }
+        ]
+    },
+    "531": {
+        "page_index": 531,
+        "image_filename": "page_531.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_531.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "532": {
+        "page_index": 532,
+        "image_filename": "page_532.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_532.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "533": {
+        "page_index": 533,
+        "image_filename": "page_533.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_533.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "534": {
+        "page_index": 534,
+        "image_filename": "page_534.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_534.png",
+        "parity_type": "mix",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "535": {
+        "page_index": 535,
+        "image_filename": "page_535.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_535.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "536": {
+        "page_index": 536,
+        "image_filename": "page_536.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_536.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "537": {
+        "page_index": 537,
+        "image_filename": "page_537.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_537.png",
+        "parity_type": "mix",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "538": {
+        "page_index": 538,
+        "image_filename": "page_538.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_538.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": [
+            {
+                "row": 6,
+                "col": 10
+            }
+        ]
+    },
+    "539": {
+        "page_index": 539,
+        "image_filename": "page_539.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_539.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "540": {
+        "page_index": 540,
+        "image_filename": "page_540.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_540.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "541": {
+        "page_index": 541,
+        "image_filename": "page_541.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_541.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "542": {
+        "page_index": 542,
+        "image_filename": "page_542.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_542.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "543": {
+        "page_index": 543,
+        "image_filename": "page_543.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_543.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "544": {
+        "page_index": 544,
+        "image_filename": "page_544.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_544.png",
+        "parity_type": "mix",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "545": {
+        "page_index": 545,
+        "image_filename": "page_545.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_545.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": [
+            {
+                "row": 5,
+                "col": 6
+            }
+        ]
+    },
+    "546": {
+        "page_index": 546,
+        "image_filename": "page_546.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_546.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "547": {
+        "page_index": 547,
+        "image_filename": "page_547.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_547.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "548": {
+        "page_index": 548,
+        "image_filename": "page_548.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_548.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "549": {
+        "page_index": 549,
+        "image_filename": "page_549.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_549.png",
+        "parity_type": "all_even",
+        "center_character": "2",
+        "black_blocks": []
+    },
+    "550": {
+        "page_index": 550,
+        "image_filename": "page_550.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_550.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "551": {
+        "page_index": 551,
+        "image_filename": "page_551.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_551.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "552": {
+        "page_index": 552,
+        "image_filename": "page_552.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_552.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "553": {
+        "page_index": 553,
+        "image_filename": "page_553.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_553.png",
+        "parity_type": "mix",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "554": {
+        "page_index": 554,
+        "image_filename": "page_554.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_554.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": []
+    },
+    "555": {
+        "page_index": 555,
+        "image_filename": "page_555.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_555.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "556": {
+        "page_index": 556,
+        "image_filename": "page_556.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_556.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "557": {
+        "page_index": 557,
+        "image_filename": "page_557.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_557.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "558": {
+        "page_index": 558,
+        "image_filename": "page_558.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_558.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "559": {
+        "page_index": 559,
+        "image_filename": "page_559.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_559.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "560": {
+        "page_index": 560,
+        "image_filename": "page_560.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_560.png",
+        "parity_type": "all_odd",
+        "center_character": "3",
+        "black_blocks": []
+    },
+    "561": {
+        "page_index": 561,
+        "image_filename": "page_561.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_561.png",
+        "parity_type": "mix",
+        "center_character": "A",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 318,
+            "block_shift": "N/A"
+        }
+    },
+    "562": {
+        "page_index": 562,
+        "image_filename": "page_562.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_562.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "563": {
+        "page_index": 563,
+        "image_filename": "page_563.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_563.png",
+        "parity_type": "all_even",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "564": {
+        "page_index": 564,
+        "image_filename": "page_564.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_564.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "565": {
+        "page_index": 565,
+        "image_filename": "page_565.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_565.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "566": {
+        "page_index": 566,
+        "image_filename": "page_566.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_566.png",
+        "parity_type": "all_odd",
+        "center_character": "7",
+        "black_blocks": []
+    },
+    "567": {
+        "page_index": 567,
+        "image_filename": "page_567.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_567.png",
+        "parity_type": "mix",
+        "center_character": "0",
+        "black_blocks": [
+            {
+                "row": 12,
+                "col": 12
+            }
+        ]
+    },
+    "568": {
+        "page_index": 568,
+        "image_filename": "page_568.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_568.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "569": {
+        "page_index": 569,
+        "image_filename": "page_569.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_569.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "570": {
+        "page_index": 570,
+        "image_filename": "page_570.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_570.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "571": {
+        "page_index": 571,
+        "image_filename": "page_571.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_571.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "572": {
+        "page_index": 572,
+        "image_filename": "page_572.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_572.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": []
+    },
+    "573": {
+        "page_index": 573,
+        "image_filename": "page_573.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_573.png",
+        "parity_type": "all_even",
+        "center_character": "4",
+        "black_blocks": []
+    },
+    "574": {
+        "page_index": 574,
+        "image_filename": "page_574.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_574.png",
+        "parity_type": "mix",
+        "center_character": "8",
+        "black_blocks": [
+            {
+                "row": 4,
+                "col": 9
+            }
+        ]
+    },
+    "575": {
+        "page_index": 575,
+        "image_filename": "page_575.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_575.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "576": {
+        "page_index": 576,
+        "image_filename": "page_576.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_576.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "577": {
+        "page_index": 577,
+        "image_filename": "page_577.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_577.png",
+        "parity_type": "mix",
+        "center_character": "6",
+        "black_blocks": []
+    },
+    "578": {
+        "page_index": 578,
+        "image_filename": "page_578.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_578.png",
+        "parity_type": "mix",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "579": {
+        "page_index": 579,
+        "image_filename": "page_579.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_579.png",
+        "parity_type": "mix",
+        "center_character": "L",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 74,
+            "block_shift": "N/A"
+        }
+    },
+    "580": {
+        "page_index": 580,
+        "image_filename": "page_580.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_580.png",
+        "parity_type": "all_odd",
+        "center_character": "9",
+        "black_blocks": []
+    },
+    "581": {
+        "page_index": 581,
+        "image_filename": "page_581.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_581.png",
+        "parity_type": "all_odd",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "582": {
+        "page_index": 582,
+        "image_filename": "page_582.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_582.png",
+        "parity_type": "mix",
+        "center_character": "5",
+        "black_blocks": []
+    },
+    "583": {
+        "page_index": 583,
+        "image_filename": "page_583.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_583.png",
+        "parity_type": "mix",
+        "center_character": "O",
+        "black_blocks": [],
+        "offset_vector": {
+            "index_diff": 224,
+            "block_shift": "N/A"
+        }
+    },
+    "584": {
+        "page_index": 584,
+        "image_filename": "page_584.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_584.png",
+        "parity_type": "all_odd",
+        "center_character": "1",
+        "black_blocks": []
+    },
+    "585": {
+        "page_index": 585,
+        "image_filename": "page_585.png",
+        "image_path": "/content/drive/MyDrive/neuromancer/rendered_pages/page_585.png",
+        "parity_type": "mix",
+        "center_character": "2",
+        "black_blocks": []
+    }
+}
