@@ -98,6 +98,8 @@
                         <option value="index-desc">Page Index (Descending)</option>
                         <option value="center-alpha">Center Character (A-Z)</option>
                         <option value="blocks-count">Blocks Count (High to Low)</option>
+                        <option value="cross-offset-asc">Cross Offset (Low to High)</option>
+                        <option value="cross-offset-desc">Cross Offset (High to Low)</option>
                     </select>
                 </div>
             </div>
@@ -280,6 +282,15 @@
                     const bA = a.black_blocks ? a.black_blocks.length : 0;
                     const bB = b.black_blocks ? b.black_blocks.length : 0;
                     return bB - bA;
+                }
+                if (sortVal === 'cross-offset-asc' || sortVal === 'cross-offset-desc') {
+                    const aHas = a.offset_vector != null;
+                    const bHas = b.offset_vector != null;
+                    // Pages without an offset partner always sort to the end
+                    if (aHas !== bHas) return aHas ? -1 : 1;
+                    if (!aHas) return a.page_index - b.page_index;
+                    const diff = a.offset_vector.index_diff - b.offset_vector.index_diff;
+                    return (sortVal === 'cross-offset-asc' ? diff : -diff) || (a.page_index - b.page_index);
                 }
                 return 0;
             });
