@@ -249,6 +249,30 @@ Recent hints outside this repo are believed to point to a second solution. The s
   might belong to (solution, vault, or something else) is unknown.
 - Not verified against the live site. Treat as unverified leads only.
 
+### Trace harness (Phase 3) and ruled-out pairing test
+
+`tools/nm` now reconstructs all verified puzzle data (pages, board/mosaic, static film, wide
+periodic table, jigsaw) and traces any A–X phrase through it:
+
+- Every letter A–X maps via its jigsaw tile pair to an element: e.g.
+  `GONEPHISHING -> S Ts I F F Tl I Pa Tl I I S`, `NLMFISLAWAFT -> I Db Y Ir I Pa Db S O S Ir Ir`,
+  `TPMISOLLMOTA -> Ir F Y I Pa Ts Db Db Y Ts Ir S`.
+- `tools/nm/traces.py` also exposes ordered-pair paths: between two letters there are 4 occurrence
+  paths in one direction and 4 in the reverse direction (8 total), each with a move vector that can
+  be repeated from the destination to test whether it lands on a periodic-table element.
+- Tested same-position pairing `GONEPHISHING` vs `NLMFISLAWAFT`:
+  `G/N, O/L, N/M, E/F, P/I, H/S, I/L, S/A, H/W, I/A, N/F, G/T`.
+  - All-8-direction element hits per pair: `[1, 3, 3, 2, 2, 3, 1, 1, 0, 2, 2, 3]` (23/96 total).
+  - Forward-only (`GONEPHISHING` letter → `NLMFISLAWAFT` letter) hits: `[0, 1, 2, 2, 1, 1, 1, 1, 0, 1, 1, 3]`.
+  - **`H/W` has 0/8 hits in both directions**, so the hypothesis that a valid pair would have
+    exactly one of eight paths landing on an element (and/or be ordered first→second) is not
+    supported under the repeated-vector rule. The same-position pairing lead is therefore
+    effectively dead unless the path rule or pairing convention is different.
+- Reproduce:
+  - `python3 -m tools.nm.validate` (22/22 golden checks)
+  - `python3 -m tools.nm.traces GONEPHISHING --pairs`
+  - `python3 -m tools.nm.experiments.second_solution`
+
 ## 10. Working environment notes
 
 - `pdftotext` is not installed in the current container, so `tools/extract_pdf.py` cannot run as-is;

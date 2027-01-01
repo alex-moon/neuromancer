@@ -23,6 +23,7 @@ from .jigsaw import LETTERS, build_jigsaw
 from .periodic import COLUMNS, PERIODS, PeriodicTable
 from .pi import compute_pi_digits, get_pi_digits
 from .static import BODY_DIGITS_PER_PAGE, build_static_screen
+from .traces import InvalidPhraseError, trace_pair_paths, trace_path, trace_phrase
 from .video import build_film
 
 # (stop, 1-based screen row, 1-based screen col, stop page, expected number, letter)
@@ -264,6 +265,34 @@ def run_checks() -> list[tuple[str, bool, str]]:
         "24 element symbols spell SUM THE FIRST LINE, MOD BY ITS FINAL PAIR, IS ROW",
         jigsaw.message().upper() == EXPECTED_JIGSAW_MESSAGE,
         jigsaw.message().upper(),
+    )
+
+    # Phase 3: trace harness.
+    alphabet_trace = trace_phrase("abcdefghijklmnopqrstuvwx")
+    invalid_ok = False
+    try:
+        trace_phrase("ABCY")
+    except InvalidPhraseError:
+        invalid_ok = True
+    path = trace_path("D", 1, 30)
+    check(
+        "trace harness maps A-X phrases and move paths correctly",
+        alphabet_trace.symbols == EXPECTED_LETTER_SYMBOLS
+        and alphabet_trace.symbol_string().upper() == EXPECTED_JIGSAW_MESSAGE
+        and trace_phrase("gone phishing").phrase == "GONEPHISHING"
+        and invalid_ok
+        and path.steps[-1].symbol == "He",
+    )
+
+    pair_paths = trace_pair_paths("G", "O")
+    go_hits = [p for p in pair_paths if p.hit]
+    check(
+        "ordered-pair trace returns 8 paths and expected G/O landing",
+        len(pair_paths) == 8
+        and len(go_hits) == 1
+        and go_hits[0].symbol == "Cd"
+        and sum(1 for p in pair_paths if p.start_letter == "G") == 4
+        and sum(1 for p in pair_paths if p.start_letter == "O") == 4,
     )
 
     return checks

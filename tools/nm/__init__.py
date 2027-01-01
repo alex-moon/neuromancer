@@ -14,6 +14,28 @@ from .static import StaticScreen, build_static_screen
 from .video import Film, Stop, build_film
 from .periodic import Element, PeriodicTable
 from .jigsaw import Jigsaw, LetterPair, build_jigsaw
+from .traces import (
+    InvalidPhraseError,
+    LetterTrace,
+    PairPath,
+    PathStep,
+    PathTrace,
+    PageTraceEntry,
+    PhrasePairPaths,
+    PhraseTrace,
+    TileOccurrence,
+    default_jigsaw,
+    format_path_trace,
+    format_phrase_trace,
+    letter_occurrences,
+    normalize_phrase,
+    page_trace,
+    scan_paths,
+    trace_pair_paths,
+    trace_path,
+    trace_phrase,
+    trace_phrase_pairs,
+)
 
 __all__ = [
     "Page",
@@ -31,4 +53,24 @@ __all__ = [
     "Jigsaw",
     "LetterPair",
     "build_jigsaw",
+    "InvalidPhraseError",
+    "LetterTrace",
+    "PairPath",
+    "PathStep",
+    "PathTrace",
+    "PageTraceEntry",
+    "PhrasePairPaths",
+    "PhraseTrace",
+    "TileOccurrence",
+    "default_jigsaw",
+    "format_path_trace",
+    "format_phrase_trace",
+    "letter_occurrences",
+    "normalize_phrase",
+    "page_trace",
+    "scan_paths",
+    "trace_pair_paths",
+    "trace_path",
+    "trace_phrase",
+    "trace_phrase_pairs",
 ]
