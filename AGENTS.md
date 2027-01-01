@@ -1,12 +1,15 @@
 # AGENTS.md — neuromancer ARG workspace
 
 ## Repo purpose
-Solve the Neuromancer (Apple TV) ARG puzzles. Current target: `input/organometallic-designer-iii.pdf` → a **15-character string over `[0-9A-Z]`**.
+Solve the Neuromancer (Apple TV) ARG puzzles. **Organometallic Designer III is SOLVED**: final answer `OURFUTUREBLOOMS` ("Our future blooms"), accepted by the live site.
 
-- Current findings, verified tables, attempts, and open leads: `docs/progress.md`.
-- Forward plan/next steps: `docs/plan.md`.
-- `discord.txt` = community findings summary; `clue.txt` = latest official Apple TV hint.
+- Full illustrated walkthrough (community solve, finished 16 Dec 2026): `input/organometallic_designer_iii_walkthrough_of_the_solve.md` (figures in `input/assets/walkthrough-*.png`).
+- Verified solution details, tables, corrections and open site leads: `docs/progress.md`.
+- Remaining optional follow-ups: `docs/plan.md`.
+- `discord.txt` = community findings summary; `clue.txt` = official Apple TV hint (the 3-5-8 Braille teaser; not used in this puzzle's solve). Both are gitignored and absent from fresh clones.
 - `input/` is source material: do not modify originals. `input/pi_digits.txt` has only 20k digits; board mapping needs up to ~100k π digits (generate with `tmp/pi.py`).
+- Convert MHTML exports to Markdown: `tools/mht_to_md.py` (needs `beautifulsoup4`, `lxml`, `markdownify`).
+- Unverified second-solution lead from recent hints: 12-letter phrases `GONEPHISHING`, `NLMFISLAWAFT`, `TPMISOLLMOTA` (see `docs/progress.md` §9).
 
 ## Working directory / storage
 - Do **not** store in-progress work in `/tmp` (it gets wiped). Keep working files/scripts/data in repo `tmp/` (already gitignored).
@@ -19,6 +22,8 @@ Solve the Neuromancer (Apple TV) ARG puzzles. Current target: `input/organometal
 - Only copy scripts into `tools/` when they are stable/useful long-term.
 
 ## Rebuild core data
+`input/all.txt` is the full `pdftotext` dump (cover + 585 pages) and can be parsed directly when
+`pdftotext` is unavailable. Otherwise:
 ```bash
 python3 tools/extract_pdf.py input/organometallic-designer-iii.pdf -o tmp/extracted.json
 python3 tools/analyze.py tmp/extracted.json
@@ -41,7 +46,7 @@ python3 tmp/pi.py 100000   # writes tmp/pi_digits_100k.txt; verify pi[26676-1:26
   - UI strings are encoded via custom base64 decoder in `assets/lobes-C-Mivlqw.js` (export `o`); decoded JSON array has 69 strings; `application.body` (index 58) says **“You'll prove your success with a 15-character string.”**
   - Hash formula for both solution and vault: `sha256("osos-entry:" + INPUT.toUpperCase())` hex.
 - APIs with `Authorization: Bearer <sessionToken>`:
-  - `POST /api/console/solution` body `{"solutionHash": "..."}`; 403 wrong, 200 returns `{questionToken}`. **Rate-limited: do not brute force or submit low-confidence guesses.** No candidate submitted yet.
+  - `POST /api/console/solution` body `{"solutionHash": "..."}`; 403 wrong, 200 returns `{questionToken}`. **Rate-limited: do not brute force.** Final answer `OURFUTUREBLOOMS` is accepted per the walkthrough; its `questionToken` / next lore step is optional and not yet captured in this workspace.
   - `POST /api/console/vault` body `{"passwordHash": "..."}`; guess `OFOMFHS` failed 403.
   - `POST /api/console/questions` body `{}` returns Fabrication quiz Q1 (separate from PDF puzzle).
 - `POST /api/forum` body `{"forumKeys":[]}` (no auth required) returns 5 articles, including `short_story` with `OFOMFHS`; no confirmed link to PDF answer.
@@ -52,7 +57,7 @@ python3 tmp/pi.py 100000   # writes tmp/pi_digits_100k.txt; verify pi[26676-1:26
 - bits 3,4,5 = dots 4,5,6 = right col rows 0,1,2
 - bit 6 = dot 7 = left col row 3
 - bit 7 = dot 8 = right col row 3
-(Bit3 is **not** row3col0; using the wrong mapping garbles the image.) Correct render: 2×2 four-lobe/circle motif; three filled blobs contain literal digits `3`, `5`, `8`; top-right is hollow/outline.
+(Bit3 is **not** row3col0; using the wrong mapping garbles the image.) Correct render: 2×2 four-lobe/circle motif; three filled blobs contain literal digits `3`, `5`, `8`; top-right is hollow/outline. This 3-5-8 teaser turned out not to be used in the PDF solve.
 
 ## Safety / workflow
 - Never commit unless user explicitly asks. Do not add secrets.
