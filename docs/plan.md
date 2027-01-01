@@ -62,6 +62,46 @@ Proposed location: `tools/nm/` (pure Python dataclasses).
 - Avoid building a large cipher-search framework until the static/periodic-table route shows
   evidence.
 
+### Phase 4 — next investigation plan (second-solution data mining)
+
+The simple same-position 8-path rule is falsified (`H/W` has 0/8 element landings), so the next
+pass focuses on unused channels and direct searches for a 12-letter A–X plaintext:
+
+1. **Mine underused channels**
+   - **`offset_vector` (`index_diff`)** — 48 lettered jigsaw pages, one unique value per A–X letter
+     (36–430). Test as book-cipher indices into π / pages / headers / centre digits, or as a
+     24-letter numeric key.
+   - **Hidden-shape digit→letter map** (`0..9 -> W B H L I A T C E K`) — exact letter assignment
+     was unused in the first solve; apply to centre digits, headers, jigsaw digits, and other digit
+     streams (note the map covers only 10 letters, so it cannot directly produce most A–X phrases).
+   - **58 letterless jigsaw tiles** — inspect their centre digits, headers and bodies (not read in
+     Phase 2), plus the 10 letter-picture pages beyond their digit→letter summary.
+   - **3-5-8 clue** — `538` was an accepted ARG solution in the shared input field; test 3/5/8 as
+     indices/positions (1-based and 0-based) into candidate phrases, jigsaw data, and letter pairs.
+
+2. **Re-examine jigsaw geometry**
+   - Treat the 48 jigsaw letters on the ragged 5-row grid as a word-search / route grid: rows,
+     columns, diagonals, and Boggle-style adjacent paths matching candidate phrases or natural
+     12-letter A–X streams.
+
+3. **Occurrence-walk brute force**
+   - Each letter has two jigsaw occurrences: enumerate all 2^12 = 4096 occurrence choices per
+     candidate phrase. Score every walk under several consecutive-step criteria (repeated-vector
+     element landings, all-in-bounds, etc.) instead of relying on same-position pairing.
+
+4. **Pairing / matching search**
+   - Build a bipartite graph between the 12 positions of `GONEPHISHING` and `NLMFISLAWAFT` where an
+     edge satisfies a unique-landing criterion (exactly one of 8 paths, forward-only, etc.); count /
+     inspect perfect matchings (2^12 subset DP) to see whether a different pairing works.
+
+5. **Direct 12-letter stream search**
+   - Generate natural A–X letter streams (jigsaw rows/columns, mapped digit streams, offset-derived
+     transforms) and scan for candidate phrases and plausible 12-letter A–X strings; record
+     positive or negative findings in `docs/progress.md`.
+
+*(Phase 4 experiments are implemented in `tools/nm/experiments/second_solution_ideas.py`; all
+tested approaches were negative — see `docs/progress.md` §9.)*
+
 ## Other optional threads (lower priority)
 
 - Capture `questionToken` / next lore by submitting `OURFUTUREBLOOMS` if a live session is
@@ -76,6 +116,7 @@ Proposed location: `tools/nm/` (pure Python dataclasses).
 
 - The confirmed primary answer is 15 chars; the second-solution candidates are 12 chars, so they
   may target a different input (solution, vault, or another stage).
-- Validate any trace transform against the known solve first; treat `THEBEEWCAALLBAE` and the
-  3-5-8 teaser as known false leads/decoys.
+- Validate any trace transform against the known solve first; `THEBEEWCAALLBAE` was a failed PDF
+  extraction. The 3-5-8 clue itself was an accepted ARG solution (`538`) in the same console input
+  field, though it is not part of the Organometallic Designer III PDF solve.
 - `tmp/`, `clue.txt`, `discord.txt` are gitignored and absent from fresh clones.
