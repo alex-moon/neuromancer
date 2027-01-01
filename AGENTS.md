@@ -45,6 +45,7 @@ python3 tmp/pi.py 100000   # writes tmp/pi_digits_100k.txt; verify pi[26676-1:26
   - Main JS `assets/index-58-lhwKN.js`, chapter JS `assets/1-BgGosXwo.js`.
   - UI strings are encoded via custom base64 decoder in `assets/lobes-C-Mivlqw.js` (export `o`); decoded JSON array has 69 strings; `application.body` (index 58) says **“You'll prove your success with a 15-character string.”**
   - Hash formula for both solution and vault: `sha256("osos-entry:" + INPUT.toUpperCase())` hex.
+  - All ARG stages/solutions use the same console input field (e.g. `538` from the 3-5-8 clue and `OURFUTUREBLOOMS` were both accepted).
 - APIs with `Authorization: Bearer <sessionToken>`:
   - `POST /api/console/solution` body `{"solutionHash": "..."}`; 403 wrong, 200 returns `{questionToken}`. **Rate-limited: do not brute force.** Final answer `OURFUTUREBLOOMS` is accepted per the walkthrough; its `questionToken` / next lore step is optional and not yet captured in this workspace.
   - `POST /api/console/vault` body `{"passwordHash": "..."}`; guess `OFOMFHS` failed 403.
@@ -57,7 +58,7 @@ python3 tmp/pi.py 100000   # writes tmp/pi_digits_100k.txt; verify pi[26676-1:26
 - bits 3,4,5 = dots 4,5,6 = right col rows 0,1,2
 - bit 6 = dot 7 = left col row 3
 - bit 7 = dot 8 = right col row 3
-(Bit3 is **not** row3col0; using the wrong mapping garbles the image.) Correct render: 2×2 four-lobe/circle motif; three filled blobs contain literal digits `3`, `5`, `8`; top-right is hollow/outline. This 3-5-8 teaser turned out not to be used in the PDF solve.
+(Bit3 is **not** row3col0; using the wrong mapping garbles the image.) Correct render: 2×2 four-lobe/circle motif; three filled blobs contain literal digits `3`, `5`, `8`; top-right is hollow/outline. This 3-5-8 teaser turned out not to be used in the PDF solve, but `538` was an accepted ARG solution in the shared console input field.
 
 ## Safety / workflow
 - Never commit unless user explicitly asks. Do not add secrets.

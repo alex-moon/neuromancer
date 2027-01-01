@@ -203,8 +203,9 @@ reproduces every tens/units digit, number, and letter in the table, giving `OURF
   the hidden-letter substitution happened to start with `THEBEE`, but it is not the answer or an
   intermediate ciphertext. The real answer uses each stop's own screen coordinate plus the (3 NE,
   1 SE) offsets, then alphabet positions.
-- **The 3-5-8 Braille teaser (`clue.txt`) plays no part in this solve** — it was a maker teaser
-  posted while players were stuck (possibly for a later stage).
+- **The 3-5-8 Braille teaser (`clue.txt`) plays no part in this PDF solve**, but it was not a dead
+  decoy: per owner clarification, `538` was itself an accepted ARG solution entered in the same
+  console input field (the ARG reuses one solution field across stages).
 - **The exact BLACK/WHITE digit→letter mapping is not required** — only odd = black / even = white.
 - **Jigsaw role is no longer unknown**: the shape is the periodic-table gap; A–X pairs give the 24
   element symbols encoding the row-rule message. The jigsaw centre digits and other tile body
@@ -223,7 +224,8 @@ reproduces every tens/units digit, number, and letter in the table, giving `OURF
 - UI string: *"You'll prove your success with a 15-character string."*
 - Both solution and vault hash: `sha256("osos-entry:" + INPUT.toUpperCase())` hex.
 - `POST /api/console/solution` body `{"solutionHash": "..."}` — 403 wrong, 200 returns
-  `{questionToken}`. Rate-limited: do not brute force.
+  `{questionToken}`. Rate-limited: do not brute force. All ARG stages/solutions use this same input
+  field; `538` (the 3-5-8 clue) and `OURFUTUREBLOOMS` were both accepted here.
 - `POST /api/console/vault` body `{"passwordHash": "..."}` — guess `OFOMFHS` returned 403.
 - `POST /api/console/questions` body `{}` returns Fabrication quiz Q1 (separate from PDF puzzle;
   brochure suggests 1990s, likely answer D — not verified).
@@ -272,6 +274,27 @@ periodic table, jigsaw) and traces any A–X phrase through it:
   - `python3 -m tools.nm.validate` (22/22 golden checks)
   - `python3 -m tools.nm.traces GONEPHISHING --pairs`
   - `python3 -m tools.nm.experiments.second_solution`
+
+### Phase 4 experiments (all negative so far)
+
+Implemented in `tools/nm/experiments/second_solution_ideas.py`:
+
+- **offset_vector channel**: A–X map to unique `index_diff` values 36–430 (`A318 … X36`).
+  Offset mod26, π digit/pair at offset index, and metadata centre at offset index all produce
+  gibberish for the three candidates.
+- **Hidden-shape digit→letter map**: alphabet is only `{A,B,C,E,H,I,K,L,T,W}`, so all three
+  candidates contain letters it cannot produce. No candidate substring occurs in mapped static or
+  jigsaw digit streams.
+- **Jigsaw spatial grid**: the 48 letters on the ragged 5-row grid have no straight-line run of
+  ≥12 letters and no Boggle-style adjacent path spelling any candidate.
+- **2^12 occurrence walks**: across all 4096 occurrence choices per phrase, the maximum number of
+  consecutive repeated-vector element landings is 5/11 (`GONEPHISHING`), 7/11 (`NLMFISLAWAFT`),
+  6/11 (`TPMISOLLMOTA`); no walk lands on an element at every step.
+- **Bipartite pairing** (`GONEPHISHING` ↔ `NLMFISLAWAFT` positions): perfect matchings are **0**
+  under “exactly one of 8 hits”, **0** under forward-only-no-reverse, **0** under forward-only-any;
+  “exactly one forward hit” has 17952 matchings (weak, allows reverse hits and not selective).
+- **3-5-8 indices** (1-based [3,5,8]): `NPS`, `MIA`, `MSL` for the three candidates — no signal
+  (0-based: `EHH`, `FSW`, `IOM`).
 
 ## 10. Working environment notes
 
