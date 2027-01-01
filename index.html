@@ -45,7 +45,27 @@
 
         <!-- Controls Section for Free Mode -->
         <section id="controls-free-mode" class="bg-slate-800 rounded-xl p-6 border border-slate-700/50 shadow-sm space-y-6">
-            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-6 gap-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Page Category</label>
+                    <select id="filter-category" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:ring-2 focus:ring-teal-500">
+                        <option value="all">All Categories</option>
+                        <optgroup label="Major roles">
+                            <option value="static">Static — Video (225)</option>
+                            <option value="border">Border — Frame (216)</option>
+                            <option value="jigsaw">Jigsaw — All (106)</option>
+                            <option value="letter_picture">Letter Picture — Colour Hint (10)</option>
+                            <option value="black_square">Black-Square — Pi Hint (28)</option>
+                            <option value="cover">Cover (1)</option>
+                        </optgroup>
+                        <optgroup label="Subkinds">
+                            <option value="border_odd">Border — All Odd / Black (187)</option>
+                            <option value="border_even">Border — All Even / White (29)</option>
+                            <option value="jigsaw_lettered">Jigsaw — Lettered A-X (48)</option>
+                            <option value="jigsaw_letterless">Jigsaw — Letterless (58)</option>
+                        </optgroup>
+                    </select>
+                </div>
                 <div>
                     <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Parity Type</label>
                     <select id="filter-parity" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:ring-2 focus:ring-teal-500">
@@ -98,6 +118,7 @@
                         <option value="index-desc">Page Index (Descending)</option>
                         <option value="center-alpha">Center Character (A-Z)</option>
                         <option value="blocks-count">Blocks Count (High to Low)</option>
+                        <option value="tile-reading">Tile Position (Reading Order)</option>
                         <option value="cross-offset-asc">Cross Offset (Low to High)</option>
                         <option value="cross-offset-desc">Cross Offset (High to Low)</option>
                     </select>
@@ -224,6 +245,7 @@
                 applyFiltersAndSorting();
             });
 
+        document.getElementById('filter-category').addEventListener('change', applyFiltersAndSorting);
         document.getElementById('filter-parity').addEventListener('change', applyFiltersAndSorting);
         document.getElementById('filter-blocks').addEventListener('change', applyFiltersAndSorting);
         document.getElementById('filter-center').addEventListener('change', applyFiltersAndSorting);
@@ -236,6 +258,7 @@
 
         function applyFiltersAndSorting() {
             if (currentMode !== 'free') return;
+            const categoryVal = document.getElementById('filter-category').value;
             const parityVal = document.getElementById('filter-parity').value;
             const blocksVal = document.getElementById('filter-blocks').value;
             const centerVal = document.getElementById('filter-center').value;
@@ -244,6 +267,7 @@
             const sortVal = document.getElementById('sort-rule').value;
 
             currentFilteredPages = allPages.filter(page => {
+                if (categoryVal !== 'all' && page.category !== categoryVal && page.page_kind !== categoryVal) return false;
                 if (parityVal !== 'all' && page.parity_type !== parityVal) return false;
                 if (blocksVal === 'has_blocks' && (!page.black_blocks || page.black_blocks.length === 0)) return false;
                 if (blocksVal === 'no_blocks' && page.black_blocks && page.black_blocks.length > 0) return false;
@@ -282,6 +306,17 @@
                     const bA = a.black_blocks ? a.black_blocks.length : 0;
                     const bB = b.black_blocks ? b.black_blocks.length : 0;
                     return bB - bA;
+                }
+                if (sortVal === 'tile-reading') {
+                    const groupRank = p => p.category === 'static' ? 0 : p.category === 'jigsaw' ? 1 : 2;
+                    const ga = groupRank(a);
+                    const gb = groupRank(b);
+                    if (ga !== gb) return ga - gb;
+                    const aHas = a.tile_order != null;
+                    const bHas = b.tile_order != null;
+                    if (aHas && bHas) return a.tile_order - b.tile_order;
+                    if (aHas !== bHas) return aHas ? -1 : 1;
+                    return a.page_index - b.page_index;
                 }
                 if (sortVal === 'cross-offset-asc' || sortVal === 'cross-offset-desc') {
                     const aHas = a.offset_vector != null;
@@ -338,6 +373,43 @@
             renderTargetGrid(gridSet2, set2Pages);
         }
 
+        const PAGE_KIND_BADGES = {
+            cover: 'Cover',
+            static: 'Static',
+            border_odd: 'Border odd',
+            border_even: 'Border even',
+            jigsaw_lettered: 'Jigsaw letter',
+            jigsaw_letterless: 'Jigsaw plain',
+            letter_picture: 'Letter hint',
+            black_square: 'Pi hint'
+        };
+        const PAGE_KIND_LABELS = {
+            cover: 'Cover page',
+            static: 'Static — video screen',
+            border_odd: 'Border — all odd (black tile)',
+            border_even: 'Border — all even (white tile)',
+            jigsaw_lettered: 'Jigsaw — lettered A-X',
+            jigsaw_letterless: 'Jigsaw — no centre letter',
+            letter_picture: 'Letter picture — colour-rule hint',
+            black_square: 'Black-square — pi hint'
+        };
+        const CATEGORY_BADGE_STYLES = {
+            cover: 'bg-amber-950/90 border-amber-500 text-amber-200',
+            static: 'bg-teal-950/90 border-teal-500 text-teal-200',
+            border: 'bg-slate-900/90 border-slate-500 text-slate-200',
+            jigsaw: 'bg-blue-950/90 border-blue-500 text-blue-200',
+            letter_picture: 'bg-purple-950/90 border-purple-500 text-purple-200',
+            black_square: 'bg-rose-950/90 border-rose-500 text-rose-200'
+        };
+        const CATEGORY_TEXT_STYLES = {
+            cover: 'text-amber-300',
+            static: 'text-teal-300',
+            border: 'text-slate-200',
+            jigsaw: 'text-blue-300',
+            letter_picture: 'text-purple-300',
+            black_square: 'text-rose-300'
+        };
+
         function renderTargetGrid(containerElement, pagesList) {
             containerElement.innerHTML = '';
             if (pagesList.length === 0) {
@@ -360,6 +432,12 @@
                 card.setAttribute('data-index', page.page_index);
                 const centerCharLabel = page.center_character ? page.center_character : 'N/A';
                 const blocksCount = page.black_blocks ? page.black_blocks.length : 0;
+                const category = page.category || 'unknown';
+                const kindBadge = PAGE_KIND_BADGES[page.page_kind] || page.category || 'Unknown';
+                const kindLabel = PAGE_KIND_LABELS[page.page_kind] || page.page_kind || 'Unknown';
+                const badgeStyle = CATEGORY_BADGE_STYLES[category] || 'bg-slate-900/90 border-slate-700 text-slate-300';
+                const kindTextStyle = CATEGORY_TEXT_STYLES[category] || 'text-slate-300';
+                const roleTitle = page.role || kindLabel;
 
                 let walkthroughHTML = '';
                 if (page.hidden_shape) {
@@ -388,6 +466,7 @@
                     <div class="relative aspect-square bg-slate-950/50">
                         <img src="rendered_pages/${page.image_filename}" alt="Page ${page.page_index}" class="w-full h-full object-contain" loading="lazy">
                         <span class="absolute top-2 left-2 px-2 py-0.5 ${isTPage ? 'bg-orange-900 border-orange-500' : 'bg-slate-900/90 border-slate-700'} border rounded-md text-[10px] font-bold ${isTPage ? 'text-orange-200' : 'text-slate-300'}">#${page.page_index}</span>
+                        <span title="${roleTitle}" class="absolute top-2 right-2 px-2 py-0.5 ${badgeStyle} border rounded-md text-[10px] font-bold">${kindBadge}</span>
                     </div>
                     <div class="p-3 flex-1 flex flex-col justify-between space-y-2">
                         <div>
@@ -399,6 +478,16 @@
                                 <span>Center:</span>
                                 <span class="${isTPage ? 'text-orange-400' : 'text-teal-400'} font-black">${centerCharLabel}</span>
                             </div>
+                            <div class="flex justify-between items-center text-[10px] uppercase tracking-wider text-slate-400 font-bold mt-1 gap-2">
+                                <span class="shrink-0">Type:</span>
+                                <span class="${kindTextStyle} text-right">${kindLabel}</span>
+                            </div>
+                            ${page.tile_order != null ? `
+                            <div class="flex justify-between items-center text-[10px] uppercase tracking-wider text-slate-400 font-bold mt-1">
+                                <span>Tile:</span>
+                                <span class="text-sky-300">r${page.tile_row} c${page.tile_col} · #${page.tile_order}</span>
+                            </div>` : ''}
+                            ${page.role ? `<div class="mt-1 text-[9px] text-slate-400 italic">${page.role}</div>` : ''}
                             ${walkthroughHTML}
                         </div>
                         <div class="pt-2 border-t border-slate-700/40 flex justify-between items-center text-[10px] text-slate-400">
