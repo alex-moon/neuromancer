@@ -4,7 +4,9 @@ Run from repo root:
     python3 -m tools.nm.experiments.generate_candidates
 
 Writes tools/nm/experiments/candidates_12.txt with sections ordered from
-most puzzle-derived to broad English word-list coverage.
+seed-derived transformations to puzzle-data-derived 12-grams.  Only
+transformations of the seed phrases and data from the PDF are included;
+external word lists and site/forum text are deliberately excluded.
 """
 
 from __future__ import annotations
@@ -19,17 +21,12 @@ from ..pages import REPO_ROOT, load_pages
 from ..periodic import PeriodicTable
 from ..pi import get_pi_digits
 from ..static import build_static_screen
-from ..traces import letter_occurrences, trace_pair_paths
+
 
 OUT_PATH = Path(__file__).with_name("candidates_12.txt")
 AX12 = re.compile(r"^[A-X]{12}$")
 HIDDEN_MAP = {str(d): ch for d, ch in enumerate("WBHLIATCEK")}
 SEEDS = ("GONEPHISHING", "NLMFISLAWAFT", "TPMISOLLMOTA")
-SITE_TOKENS = (
-    "MATHEMATICAL", "CONTRIBUTORS", "INTERRUPTION", "INTERSECTION",
-    "COORDINATING", "PHILOSOPHERS", "COMPETENCIES", "DEMONSTRATES",
-    "DISENCHANTED", "DISASSEMBLED",
-)
 
 
 def caesar(text: str, shift: int) -> str:
@@ -204,20 +201,6 @@ def generate() -> "OrderedDict[str, list[str]]":
             all_jig.append(HIDDEN_MAP.get(tok, tok))
     vals.update(ngrams("".join(all_jig)))
     add_section("puzzle-data 12-grams (mapped streams / jigsaw)", vals)
-
-    # 6. Public site/forum text tokens observed 2027-01-01.
-    add_section("public site/forum 12-letter A-X tokens", SITE_TOKENS)
-
-    # 7. English dictionary words (lowercase entries) restricted to A-X letters.
-    word_path = Path("/usr/share/dict/american-english")
-    if word_path.exists():
-        words = []
-        for line in word_path.read_text(encoding="utf-8", errors="ignore").splitlines():
-            if re.fullmatch(r"[a-z]{12}", line):
-                w = line.upper()
-                if AX12.fullmatch(w):
-                    words.append(w)
-        add_section("English 12-letter words over A-X", words)
 
     return sections
 
