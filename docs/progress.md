@@ -296,6 +296,42 @@ Implemented in `tools/nm/experiments/second_solution_ideas.py`:
 - **3-5-8 indices** (1-based [3,5,8]): `NPS`, `MIA`, `MSL` for the three candidates — no signal
   (0-based: `EHH`, `FSW`, `IOM`).
 
+### Experimental branch: visual + creative searches
+
+`tools/nm/experiments/visual_exploration.py` generates PNGs in
+`tools/nm/experiments/visuals/`; `creative_search.py` runs additional searches.
+
+- **Visual checks (no new hidden image/message found):** static screen centre digits and
+  hidden-map letters; expanded static/board page grids (parity + digits); jigsaw assembled centre
+  tokens, letter-only grid, body digit/parity mosaic, pair-line drawing; film contact sheet all
+  210 frames; board centre/header grids; class average/parity overlays; page-order 15×39 grids;
+  non-board 144 pages in 12×12; digit masks; header-position sheets; hint-highlighted jigsaw grids;
+  black-square page order plot.
+- **Film pattern mining:** only the known 3×3 X bitmap is deliberately repeated (exactly 45
+  occurrences, all at the 15 stops; no accidental X left). 4×4 pattern maxima are consistent with
+  random noise; no second deliberate shape found.
+- **P1/P2 observation:** reading the 48 jigsaw centre letters in row-major tile order and splitting
+  first vs second occurrences gives two length-24 permutations of A–X:
+  `first = OQKNLIUDFJWPESBGCVMRATHX`, `second = DJWPEKQGNRAIUVMFLOSBTXCH`. Tested as direct
+  substitution keys and short compositions; no signal yet, but they are natural 24-letter key
+  material.
+- **Stop-page offset rescan:** scanning every valid pair of digit offsets from the 15 stop
+  coordinates recovers only `OURFUTUREBLOOMS` at NE3/SE1 (-3,+3) / (+1,+1); no alternate 12-letter
+  message.
+- **Jigsaw letter-page same-cell offset scan:** combining same-cell digits from the two jigsaw pages
+  of each hint letter across all 225 cells and simple rules (ab/ba/sum/diff/product) yields no
+  readable output.
+- **More negative searches:** jigsaw letter orderings (row/column/snake/page/offset/element/first-
+  second) raw and under Vigenère/Beaufort/columnar hint keys; keyed window scans over mapped
+  static/jigsaw/token streams; page-order header/centre/page-number stream miner; hint anagram and
+  pattern checks (`GONE PHISHING`; `NLMFISLAWAFT` shares a substitution pattern with `TRANSCRIBING`
+  but random 12-letter patterns match a word-list pattern ~33% of the time, so not significant).
+- **Unexplained data point:** PDF page 538 (jigsaw tile at (7,1), no centre letter) has a 5×5 block
+  of 24/25 digits ≥5 at rows 2–6, cols 4–8; across all non-border pages such an extreme is ~3%
+  likely by chance, and it coincides with the accepted solution `538`. Maybe chance, but worth a
+  second look.
+- Branch: `experimental` (off `feature/12-letter-candidates`); main is untouched.
+
 ## 10. Working environment notes
 
 - `pdftotext` is not installed in the current container, so `tools/extract_pdf.py` cannot run as-is;
