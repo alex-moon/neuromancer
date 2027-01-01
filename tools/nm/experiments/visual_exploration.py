@@ -3,8 +3,9 @@
 Run from repo root:
     python3 -m tools.nm.experiments.visual_exploration [--out DIR]
 
-Requires numpy + matplotlib.  Outputs are regenerated into
-tools/nm/experiments/visuals/ by default.
+Requires numpy + matplotlib.  Outputs are regenerated into the gitignored
+tmp/visuals/ directory by default (the reviewed set lives in Spaces at
+s3://neuromancer/visuals/).
 """
 
 from __future__ import annotations
@@ -17,12 +18,12 @@ import numpy as np
 
 from ..board import build_board
 from ..jigsaw import build_jigsaw
-from ..pages import load_pages
+from ..pages import REPO_ROOT, load_pages
 from ..periodic import PeriodicTable
 from ..static import build_static_screen
 from ..video import build_film
 
-OUT_DEFAULT = Path(__file__).with_name("visuals")
+OUT_DEFAULT = REPO_ROOT / "tmp" / "visuals"
 HIDDEN = {str(d): ch for d, ch in enumerate("WBHLIATCEK")}
 HINTS = ("GONEPHISHING", "NLMFISLAWAFT", "TPMISOLLMOTA")
 
